@@ -21,7 +21,7 @@
     "notation:render": "node scripts/render-notation.mjs"
   },
   "devDependencies": {
-    "jsdom": "31.1.0",
+    "jsdom": "31.3.0",
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "vexflow": "5.11.0",
