@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11639/index.cnxml"
 ---
 
+[Further study](#review-44-further)
+
 *An overview of music tuning systems*
 
 ## Introduction
@@ -154,6 +156,7 @@ It should also be noted that some music traditions around the world do not use t
 
 Some music traditions even use an extremely precise version of wide tuning. The [gamelan](https://cnx.org/content/m15796) orchestras of southeast Asia, for example, have an aesthetic preference for the \"lively and full\" sounds that come from instruments playing near, not on, the same pitch. In some types of gamelans, pairs of instruments are tuned very precisely so that each pair produces beats, and the rate of the beats is the same throughout the entire [range](ch-23-range.md) of that gamelan. Long-standing traditions allow gamelan craftsmen to reliably produce such impressive feats of tuning.
 
+(review-44-further)=
 ## Further Study
 
 - Kyle Gann\'s [An Introduction to Historical Tunings](http://www.kylegann.com/histune.html) is a good source about both the historical background and more technical information about various tunings. It also includes some audio examples.

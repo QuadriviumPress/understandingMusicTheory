@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11648/index.cnxml"
 ---
 
+[Practice](#review-13-practice)
+
 *An introduction to the basic element of music called tempo, with some useful terms.*
 
 The *tempo* of a piece of music is its speed. There are two ways to specify a tempo. Metronome markings are absolute and specific. Other tempo markings are verbal descriptions which are more relative and subjective. Both types of markings usually appear above the staff, at the beginning of the piece, and then at any spot where the tempo changes. Markings that ask the player to deviate slightly from the main tempo, such as ritardando may appear either above or below the staff.
@@ -47,6 +49,7 @@ These terms, along with a little more Italian, will help you decipher most tempo
 - **meno** - less (\"MAY-no\")
 - **mosso** - literally \"moved\"; motion or movement (\"MOE-so\")
 
+(review-13-practice)=
 > **Practice**
 >
 > > **Question**

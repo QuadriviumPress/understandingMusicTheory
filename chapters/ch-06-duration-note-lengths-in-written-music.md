@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10945/index.cnxml"
 ---
 
+[Practice](#review-06-practice)
+
 *In standard music notation, the duration (time length) of a particular note is defined by how long it lasts compared to a whole note.*
 
 ## The Shape of a Note
@@ -55,6 +57,7 @@ You may have also noticed that the note lengths sound like fractions in arithmet
 > ![Three duration equations comparing whole, half, quarter, and eighth notes.](../images/notation/note-value-equations.svg)
 >
 
+(review-06-practice)=
 > **Practice**
 >
 > > **Question**

@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10941/index.cnxml"
 ---
 
+[Practice](#review-02-practice)
+
 *The clef symbol on a musical staff tells you which pitches belong on the lines and spaces of that staff.*
 
 ## Treble Clef and Bass Clef
@@ -64,6 +66,7 @@ The G indicated by the treble clef is the G above [middle C](ch-28-octaves-and-t
 
 Middle C is above the bass clef and below the treble clef; so together these two clefs cover much of the range of most voices and instruments.
 
+(review-02-practice)=
 > **Practice**
 >
 > > **Question**

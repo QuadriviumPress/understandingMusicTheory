@@ -8,12 +8,15 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10851/index.cnxml"
 ---
 
+[Practice](#review-30-practice)
+
 *A scale is a list of all the notes in a key. Major scales all follow the same interval pattern.*
 
 The simple, sing-along, nursery rhymes and folk songs we learn as children; the \"catchy\" tunes used in advertising jingles; the cheerful, toe-tapping pop and rock we dance to; the uplifting sounds of a symphony: most music in a major key has a bright sound that people often describe as cheerful, inspiring, exciting, or just plain fun.
 
 How are these moods produced? Music in a particular *key* tends to use only some of the many possible notes available; these notes are listed in the *scale* associated with that key. In major keys, the notes of the scale are often used to build \"bright\"-sounding [major chords](ch-37-naming-triads.md). They also give a strong feeling of having a tonal center, a note or chord that feels like \"home\", or \"the resting place\", in that key. The \"bright\"-sounding major chords and the strong feeling of tonality are what give major keys their happy, pleasant moods. This contrasts with the moods usually suggested by music that uses [minor](ch-31-minor-keys-and-scales.md) keys, scales, and chords. Although it also has a strong tonal center (the [Western](ch-24-classifying-music.md) tradition of tonal [harmony](ch-21-harmony.md) is based on major and minor keys and scales), music in a minor key is more likely to sound sad, ominous, or mysterious. In fact, most musicians, and even many non-musicians, can distinguish major and minor keys just by listening to the music.
 
+(review-30-practice)=
 > **Practice**
 >
 > > **Question**

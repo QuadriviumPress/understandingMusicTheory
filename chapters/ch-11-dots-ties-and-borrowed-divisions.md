@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11888/index.cnxml"
 ---
 
+[Practice](#review-11-practice)
+
 *In written music, standard note lengths are always halves (or halves of halves, and so on) of other note lengths. To get any other note length, dots, ties, or borrowed divisions must be used.*
 
 A half note is half the length of a whole note; a quarter note is half the length of a half note; an eighth note is half the length of a quarter note, and so on. (See [Duration:Note Length](ch-06-duration-note-lengths-in-written-music.md).) The same goes for rests. (See [Duration: Rest Length](ch-07-duration-rest-length.md).) But what if you want a note (or rest) length that isn\'t half of another note (or rest) length?
@@ -20,6 +22,7 @@ One way to get a different length is by dotting the note or rest. A *dotted note
 
 The dot acts as if it is adding another note half the length of the original note. A dotted quarter note, for example, would be the length of a quarter plus an eighth, because an eighth note is half the length of a quarter note.
 
+(review-11-practice)=
 > **Practice**
 >
 > > **Question**

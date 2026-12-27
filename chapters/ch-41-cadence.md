@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12402/index.cnxml"
 ---
 
+[Practice](#review-41-practice)
+
 *A cadence is a place in a piece of music that feels like a stopping or resting point. In tonal music, cadences are classified by their chord progressions.*
 
 A *cadence* is any place in a piece of music that has the feel of an ending point. This can be either a strong, definite stopping point - the end of the piece, for example, or the end of a movement or a verse - but it also refers to the \"temporary-resting-place\" pauses that round off the ends of musical ideas within each larger section.
@@ -51,6 +53,7 @@ Plagal Cadence in C major
 
 Deceptive Cadence in C major
 
+(review-41-practice)=
 > **Practice**
 >
 > > **Question**

@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12413/index.cnxml"
 ---
 
+[Practice](#review-26-practice)
+
 *For middle school and up, an explanation of how standing waves in musical instruments produce sounds with particular pitches and timbres.*
 
 ## What is a Standing Wave?
@@ -60,6 +62,7 @@ A string that's held very tightly at both ends can only vibrate at very particul
 
 The fundamental wave is the one that gives a string its [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md). But the string is making all those other possible vibrations, too, all at the same time, so that the actual vibration of the string is pretty complex. The other vibrations (the ones that basically divide the string into halves, thirds and so on) produce a whole series of *harmonics*. We don\'t hear the harmonics as separate notes, but we do hear them. They are what gives the string its rich, musical, string-like sound - its [timbre](ch-18-timbre.md). (The sound of a single frequency alone is a much more mechanical, uninteresting, and unmusical sound.) To find out more about harmonics and how they affect a musical sound, see [Harmonic Series](https://cnx.org/content/m11118).
 
+(review-26-practice)=
 > **Practice**
 >
 > > **Question**

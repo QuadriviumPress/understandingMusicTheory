@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10856/index.cnxml"
 ---
 
+[Practice](#review-31-practice)
+
 *The interval pattern for minor scales is different from that of major scales. Every minor key shares a key signature with its relative major. There are three common types of minor scales: natural minor, melodic minor, and harmonic minor. Jazz also commonly uses a "dorian minor".*
 
 ## Music in a Minor Key
@@ -22,6 +24,7 @@ Minor scales sound different from major scales because they are based on a diffe
 
 [Listen](../images/cnx/6faeb0239bfa900fbc32fc2eb77c0783bc9f26b7.midi) to these minor scales.
 
+(review-31-practice)=
 > **Practice**
 >
 > > **Question**

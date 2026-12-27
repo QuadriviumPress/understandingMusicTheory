@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10881/index.cnxml"
 ---
 
+[Practice](#review-04-practice)
+
 *The key signature at the beginning of a musical staff lists the sharps or flats in the key.*
 
 The key signature appears right after the [clef](ch-02-clef.md) symbol on the [staff](ch-01-the-staff.md). In common notation, **clef and key signature are the only symbols that normally appear on every staff. They appear so often because they are such important symbols; they tell you what note is found on each line and space of the staff.** This can change from one piece of music to another, so the musician must know the clef and key signature in order to read the music correctly; in a way, the written music is a coded message, with each note standing for a sound with a particular [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md), and the clef and key signature are the key that tell you how to decode this particular message. (For an explanation of why things are done this way, please see [how to read music](https://cnx.org/content/m43040#eip-216).)
@@ -43,6 +45,7 @@ The key of C major has no sharps or flats. F major has one flat.
 
 If the music is in a minor key, it will be in the [relative minor](ch-31-minor-keys-and-scales.md) of the major key for that key signature. You may be able to tell just from listening (see [Major Keys and Scales](ch-30-major-keys-and-scales.md)) whether the music is in a major or minor key. If not, the best clue is to look at the final [chord](ch-21-harmony.md). That chord (and often the final note of the melody, also) will usually name the key.
 
+(review-04-practice)=
 > **Practice**
 >
 > > **Question**

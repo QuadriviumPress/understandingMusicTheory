@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10867/index.cnxml"
 ---
 
+[Practice](#review-32-practice) · [Summary](#review-32-summary)
+
 *The distance between two pitches is the interval between them. The name of an interval depends both on how the notes are written and the actual distance between the notes as measured in half steps.*
 
 ## The Distance Between Pitches
@@ -38,6 +40,7 @@ If you like you can listen to each interval as written in the referenced item: [
 
 Listen to the compound intervals in the referenced item: [ninth](../images/cnx/5805bd8e4413799bf8a7519d63279259ceb9d67d.midi), [tenth](../images/cnx/b38c3b8407676b1c514800c5229b6153b0689895.midi), [eleventh](../images/cnx/8ef8a32fda8d4feb41fd2249584bf5c1681524d7.midi).
 
+(review-32-practice)=
 > **Practice**
 >
 > > **Question**
@@ -215,6 +218,7 @@ To *invert* any interval, simply imagine that one of the notes has moved one oct
 > > 4.  Minor second
 > > 5.  Major third
 
+(review-32-summary)=
 ## Summary
 
 Here is a quick summary of the above information, for reference.

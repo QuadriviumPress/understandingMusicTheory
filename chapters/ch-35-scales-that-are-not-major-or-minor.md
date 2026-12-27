@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11636/index.cnxml"
 ---
 
+[Practice](#review-35-practice)
+
 *There are many musical scales that cannot be classified as major or minor, including chromatic, whole-tone, pentatonic, blues, and various scales common to Non-Western music.*
 
 ## Introduction
@@ -46,6 +48,7 @@ In a *whole tone scale*, every interval is a [whole step](ch-29-half-steps-and-w
 
 Because all the intervals are the same, it doesn't matter much where you begin a chromatic or whole tone scale. For example, this scale would contain the same notes whether you start it on C or E.
 
+(review-35-practice)=
 > **Practice**
 >
 > > **Question**

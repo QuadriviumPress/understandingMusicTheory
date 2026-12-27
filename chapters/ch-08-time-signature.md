@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10956/index.cnxml"
 ---
 
+[Practice](#review-08-practice)
+
 *The time signature on a musical staff tells you the meter of the music by defining both the number of beats in a measure and the type of note that fills one beat.*
 
 In [common notation](ch-01-the-staff.md), the *time signature* appears at the beginning of a piece of music, right after the [key signature](ch-04-key-signature.md). Unlike the key signature, which is on every [staff](ch-01-the-staff.md), the time signature will not appear again in the music unless the meter changes. The [meter](ch-09-meter.md) of a piece is a repetitive rhythmic pulse that underlies the music. The time signature is the symbol that tells you what meter is being used in a piece of music and what [types of note](ch-06-duration-note-lengths-in-written-music.md)) are being used to write it out.
@@ -41,6 +43,7 @@ In most metered music, some of the beats are stronger (louder, more powerful, mo
 
 This time signature means that there are three quarter notes (or any combination of notes that equals three quarter notes) in every measure. A piece with this time signature would be "in three four time" or just "in three four".
 
+(review-08-practice)=
 > **Practice**
 >
 > > **Question**

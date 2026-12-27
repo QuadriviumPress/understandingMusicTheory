@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11633/index.cnxml"
 ---
 
+[Practice](#review-45-practice)
+
 *Many musical traditions, in history as well as in the modern world, are based on modes or ragas rather than on major and minor scales.*
 
 ## Introduction
@@ -84,6 +86,7 @@ Some jazz and folk music is also considered modal and also uses the Greek/mediev
 
 It is important to remember when discussing these types of music that it does not matter what specific note the modal scale starts on. What matters is the pattern of notes within the scale, and the relationship of the pattern to the [tonic](ch-30-major-keys-and-scales.md)/finalis. For example, note that the Dorian \"scale\" as written above starts on a D but basically has a C major key signature, resulting in the third and seventh notes of the scale being a [half step](ch-29-half-steps-and-whole-steps.md) lower than in a D major scale. (A jazz musician would call this *flatted* or *flat* thirds and sevenths.) So **any scale with a flatted third and seventh can be called a Dorian scale**.
 
+(review-45-practice)=
 > **Practice**
 >
 > > **Question**

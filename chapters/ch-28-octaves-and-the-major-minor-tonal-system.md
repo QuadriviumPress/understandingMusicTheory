@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10862/index.cnxml"
 ---
 
+[Practice](#review-28-practice)
+
 *Introduces the relationship between frequency, octaves, major, minor, and chromatic scales, and tonal music.*
 
 ## Where Octaves Come From
@@ -49,6 +51,7 @@ The octave below contra can be labeled CCC or Co; higher octaves can be labeled 
 > Each note is considered to be in the same octave as the C below it.
 >
 
+(review-28-practice)=
 > **Practice**
 >
 > > **Question**

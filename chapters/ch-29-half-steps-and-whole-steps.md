@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10866/index.cnxml"
 ---
 
+[Practice](#review-29-practice)
+
 *The pitch of a note is how high or low it sounds. The distance between two pitches can be measured in half steps and whole steps.*
 
 The *pitch* of a note is how high or low it sounds. Musicians often find it useful to talk about how much higher or lower one note is than another. This distance between two pitches is called the *interval* between them. In [Western music](ch-24-classifying-music.md), the small interval from one note to the next closest note higher or lower is called a *half step* or *semi-tone*.
@@ -57,6 +59,7 @@ You can count any number of whole steps or half steps between notes; just rememb
 > Going from C up to F takes five half steps.
 >
 
+(review-29-practice)=
 > **Practice**
 >
 > > **Question**

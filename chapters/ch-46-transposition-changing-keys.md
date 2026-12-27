@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10668/index.cnxml"
 ---
 
+[Practice](#review-46-practice)
+
 *Transposition, or changing the key of a piece of music, can be useful and is sometimes necessary to make music more singable or playable. Music is transposed by raising or lowering every note by the same interval.*
 
 Changing the [key](ch-30-major-keys-and-scales.md) of a piece of music is called *transposing* the music. Music in a [major key](ch-30-major-keys-and-scales.md) can be transposed to any other major key; music in a [minor key](ch-31-minor-keys-and-scales.md) can be transposed to any other minor key. (Changing a piece from minor to major or vice-versa requires many more changes than simple transposition.) A piece will also sound higher or lower once it is transposed. There are some ways to avoid having to do the transposition yourself, but learning to transpose can be very useful for performers, composers, and arrangers.
@@ -73,6 +75,7 @@ Most notes can simply be moved the correct number of lines and spaces. Whether t
 
 Flats don't necessarily transpose as flats, or sharps as sharps. For example, if the accidental originally raised the note one half step out of the key, by turning a flat note into a natural, the new accidental may raise the note one half step out of the key by turning a natural into a sharp.
 
+(review-46-practice)=
 > **Practice**
 >
 > > **Question**

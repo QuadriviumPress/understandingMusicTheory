@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10890/index.cnxml"
 ---
 
+[Practice](#review-37-practice)
+
 *The name of a chord depends on the intervals between its notes when the chord is in root position.*
 
 The [position](ch-36-triads.md) that a chord is in does make a difference in how it sounds, but it is a fairly small difference. [Listen](../images/cnx/734a1d6340d86d53f191ebc1ff4bb448e9ce8d2f.midi) to a G major chord in three different positions.
@@ -36,6 +38,7 @@ The most commonly used [triads](ch-36-triads.md) form [major](ch-30-major-keys-a
 > ![Music notation example](../images/cnx/1bfb97518f1715dcec30606eeb7c871841e687fc.png)
 >
 
+(review-37-practice)=
 > **Practice**
 >
 > > **Question**

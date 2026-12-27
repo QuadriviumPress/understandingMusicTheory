@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m13682/index.cnxml"
 ---
 
+[Practice](#review-27-practice)
+
 *Musical basics, like octaves and the timbre of a note, come from the harmonic series.*
 
 ## Introduction
@@ -26,6 +28,7 @@ When someone plays or sings a musical [tone](ch-26-standing-waves-and-musical-in
 
 What is the [color](ch-18-timbre.md) of a sound? Say an oboe plays a [middle C](ch-28-octaves-and-the-major-minor-tonal-system.md). Then a flute plays the same note at the same [dynamic](ch-15-dynamics-and-accents.md) level as the oboe. It is still easy to tell the two notes apart, because an oboe sounds different from a flute. This difference in the sounds is the *color*, or *timbre* (pronounced \"TAM-ber\") of the notes. Like a color you see, the color of a sound can be bright and bold or deep and rich. It can be heavy, light, dark, thin, smooth, murky, or clear. Some other words that musicians use to describe the timbre of a sound are: reedy, brassy, piercing, mellow, hollow, focused, transparent, breathy (pronounced BRETH-ee) or full. Listen to recordings of a [violin](../images/cnx/22f031c6c33fed96e9244e0eccde7824054a1f4e.mpg) and a [viola](../images/cnx/4b2cf8c5a6839a2e862483e250eea039a0d52d10.mpg). Although these instruments are quite similar, the viola has a noticeably \"deeper\" and the violin a noticeably \"brighter\" sound that is not simply a matter of the violin playing higher notes. Now listen to the same phrase played by an [electric guitar](../images/cnx/ce60ce663cccd53384dcb1bdc13845f830236b85.wav), an acoustic guitar with [twelve steel strings](../images/cnx/4e69e1ef29ca8b2fc32b3f209ba5b1a07991c643.wav) and an acoustic guitar with [six nylon strings](../images/cnx/e91ef1b90a4eecd4ba1f909bbc63cadb5172b6ca.wav). The words musicians use to describe timbre are somewhat subjective, but most musicians would agree with the statement that, compared with each other, the first sound is mellow, the second bright, and the third rich.
 
+(review-27-practice)=
 > **Practice**
 >
 > > **Question**

@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m13686/index.cnxml"
 ---
 
+[Practice](#review-33-practice)
+
 *The interval between two notes is related to the ratio of the frequencies of the two pitches. A notated harmonic series can show the relationship between frequency and interval. The timbre of an instrument is determined by the relative strengths of the harmonics in each note.*
 
 ## Frequency and Interval
@@ -18,6 +20,7 @@ The names of the various intervals, and the way they are written on the staff, a
 
 Look at the third harmonic in the referenced item. Its frequency is three times the frequency of the first harmonic (ratio 3:1). Remember, the frequency of the second harmonic is two times that of the first harmonic (ratio 2:1). In other words, there are two waves of the higher C for every one wave of the lower C, and three waves of the third-harmonic G for every one wave of the fundamental. So the [ratio](https://cnx.org/content/m11808) of the frequencies of the second to the third harmonics is 2:3. (In other words, two waves of the C for every three of the G.) From the harmonic series shown above, you can see that the [interval](ch-32-interval.md) between these two notes is a [perfect fifth](ch-32-interval.md). The ratio of the frequencies of all perfect fifths is 2:3.
 
+(review-33-practice)=
 > **Practice**
 >
 > > **Question**

@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11643/index.cnxml"
 ---
 
+[Practice](#review-40-practice) · [Further study](#review-40-further)
+
 *An introduction to chord relationships within a particular key.*
 
 ## Introduction
@@ -30,6 +32,7 @@ Any chord might show up in any key, but some chords are much more likely than ot
 
 To find all the basic chords in a key, build a simple triad (in the key) on each note of the scale. You'll find that although the chords change from one key to the next, the <strong>pattern</strong> of major and minor chords is always the same.
 
+(review-40-practice)=
 > **Practice**
 >
 > > **Question**
@@ -160,6 +163,7 @@ Sometimes a piece of music temporarily moves into a new key. This is called *mod
 
 A new [key signature](ch-04-key-signature.md) may help you to identify the modulation key. If there is not a change of key signature, remember that the new key is likely to contain whatever [accidentals](ch-03-pitch-sharp-flat-and-natural-notes.md) are showing up. It is also likely that many of the chords in the progression will be chords that are common in the new key. Look particularly for tonic chords and dominant sevenths. The new key is likely to be [closely related](ch-34-the-circle-of-fifths.md) to the original key, but another favorite trick in popular music is to simply move the key up one [whole step](ch-29-half-steps-and-whole-steps.md), for example from C major to D major. Modulations can make harmonic analysis much more challenging, so try to become comfortable analyzing easier pieces before tackling pieces with modulations.
 
+(review-40-further)=
 ## Further Study
 
 Although the concept of harmonic analysis is pretty basic, actually analyzing complex pieces can be a major challenge. This is one of the main fields of study for those who are interested in studying music theory at a more advanced level. One next step for those interested in the subject is to become familiar with all the ways notes may be added to basic triads. (Please see [Beyond Triads](ch-39-beyond-triads-naming-other-chords.md) for an introduction to that subject.) At that point, you may want to spend some time practicing analyzing some simple, familiar pieces. Depending on your interests, you may also want to spend time creating pleasing chord progressions by choosing chords from the correct key that will complement a melody that you know. As of this writing, the site [Music Theory for Songwriters](http://www.chordmaps.com) featured \"chord maps\" that help the student predict likely chord progressions.

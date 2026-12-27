@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10865/index.cnxml"
 ---
 
+[Practice](#review-34-practice)
+
 *Picturing a circle of fifths can help you identify key signatures, find related keys, and remember the order of sharps and flats in key signatures.*
 
 ## Related Keys
@@ -26,6 +28,7 @@ The circle of fifths gets its name from the fact that as you go from one section
 >
 > The key of D major has two sharps. Using the circle of fifths, we find that the most closely related major keys (one in each direction) are G major, with only one sharp, and A major, with three sharps. The relative minors of all of these keys (B minor, E minor, and F sharp minor) are also closely related to D major.
 
+(review-34-practice)=
 > **Practice**
 >
 > > **Question**

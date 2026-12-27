@@ -335,6 +335,23 @@ def frontmatter(module: Module) -> str:
     return "\n".join(lines) + "\n"
 
 
+def add_review_links(text, path):
+    """Give readers a way to reach the first practice block or review section."""
+    chapter = path.name.split("-")[1]
+    links = []
+    for heading, title in (("> **Practice**", "Practice"), ("## Summary", "Summary"),
+                           ("## Further Study", "Further study"),
+                           ("## Suggestions for Listening and Further Study", "Further study")):
+        if f"\n{heading}\n" not in text:
+            continue
+        target = f"review-{chapter}-{title.split()[0].lower()}"
+        text = text.replace(f"\n{heading}\n", f"\n({target})=\n{heading}\n", 1)
+        links.append(f"[{title}](#{target})")
+    if not links:
+        return text
+    return text.replace("\n---\n\n", "\n---\n\n" + " · ".join(links) + "\n\n", 1)
+
+
 def convert() -> None:
     if shutil.which("pandoc") is None:
         raise RuntimeError("Pandoc is required to import the CNX EPUB.")
@@ -418,7 +435,7 @@ def convert() -> None:
             body = re.sub(r"\n{3,}", "\n\n", body).strip() + "\n"
 
             module.output.parent.mkdir(parents=True, exist_ok=True)
-            module.output.write_text(frontmatter(module) + body, encoding="utf-8")
+            module.output.write_text(add_review_links(frontmatter(module) + body, module.output), encoding="utf-8")
             referenced_media.update(re.findall(r"\.\./images/cnx/([^\s)\"'>]+)", body))
 
         MEDIA_OUT.mkdir(parents=True, exist_ok=True)

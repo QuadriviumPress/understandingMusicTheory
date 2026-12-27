@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10877/index.cnxml"
 ---
 
+[Practice](#review-36-practice)
+
 *Triads are basic three-note chords built of thirds. They can be in root position, first inversion, or second inversion.*
 
 [Harmony](ch-21-harmony.md) in [Western music](ch-24-classifying-music.md) is based on triads. *Triads* are simple three-note [chords](ch-21-harmony.md) built of [thirds](ch-32-interval.md).
@@ -22,6 +24,7 @@ The chords in the referenced item are written in root position, which is the mos
 >
 > The type of interval or chord - major, minor, diminished, etc., is not important when you are determining the position of the chord. To simplify things, all notes in the examples and exercises below are natural, but it would not change their position at all if some notes were sharp or flat. It would, however, change the name of the triad - see [Naming Triads](ch-37-naming-triads.md).
 
+(review-36-practice)=
 > **Practice**
 >
 > > **Question**

@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11995/index.cnxml"
 ---
 
+[Practice](#review-39-practice)
+
 *The name of a chord is determined by the relationship to the tonic of every note in the chord.*
 
 ## Introduction
@@ -59,6 +61,7 @@ If you take a basic [triad](ch-36-triads.md) and add a note that is a [seventh](
 
 Listen to the differences between the [C seventh](../images/cnx/392a19e22ab714ac36f4cbddfbd4282a1481edea.mpg), [C major seventh](../images/cnx/6291362856e5792cb4f0ba9ec1236fa36dbf3450.mpg), [C minor seventh](../images/cnx/1aa5adbf0ccb241a170c40f3d19995a00145aa3c.mpg), [C diminished seventh](../images/cnx/ffd6f430f30f9a38f081d2a8502109e7caa46e8c.mpg), and [C half-diminished seventh](../images/cnx/be0fd4983577bfbd6684afeb68fd4dc6921a130f.mpg).
 
+(review-39-practice)=
 > **Practice**
 >
 > > **Question**

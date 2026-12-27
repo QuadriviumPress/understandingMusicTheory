@@ -8,12 +8,15 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11887/index.cnxml"
 ---
 
+[Practice](#review-07-practice)
+
 *In standard music notation, rests of different lengths have different shapes.*
 
 A *rest* stands for a silence in music. For each kind of [note](ch-06-duration-note-lengths-in-written-music.md), there is a written rest of the same length.
 
 ![Whole, half, quarter, eighth, sixteenth, and thirty-second rests on a treble staff.](../images/notation/rest-values.svg)
 
+(review-07-practice)=
 > **Practice**
 >
 > > **Question**

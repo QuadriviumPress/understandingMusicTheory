@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11641/index.cnxml"
 ---
 
+[Practice](#review-05-practice)
+
 *An explanation of notes, chords, keys, and scales that are written differently but sound the same.*
 
 ## Enharmonic Notes
@@ -32,6 +34,7 @@ D sharp and E flat look very different when written in common notation, but they
 
 This is an example of *enharmonic spelling*. Two notes are *enharmonic* if they sound the same on a piano but are named and written differently.
 
+(review-05-practice)=
 > **Practice**
 >
 > > **Question**

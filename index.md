@@ -16,7 +16,10 @@ notation can begin with [Sound and Acoustics](chapters/ch-25-acoustics-for-music
 or [Notes, Keys, and Scales](chapters/ch-28-octaves-and-the-major-minor-tonal-system.md).
 :::
 
-## Choose a path
+## Start reading
+
+Read the [course introduction](front/introduction.md) or choose a starting point below.
+In a Practice block, answer the question before scrolling down to the solution.
 
 | If you want to… | Begin with… |
 | --- | --- |
@@ -37,6 +40,4 @@ This web edition adapts Catherine Schmidt-Jones’s *Understanding Basic Music
 Theory* and its shorter predecessor, *Introduction to Music Theory*. The source
 material is available under Creative Commons Attribution licenses; details and
 conversion notes are recorded in [Sources and Attribution](SOURCES.md).
-
-[Begin with the course introduction](front/introduction.md).
 
