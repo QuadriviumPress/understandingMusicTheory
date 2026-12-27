@@ -98,6 +98,8 @@ project:
         - file: chapters/ch-44-tuning-systems.md
         - file: chapters/ch-45-modes-and-ragas.md
         - file: chapters/ch-46-transposition-changing-keys.md
+    - file: SOURCES.md
+      searchable: false
 site:
   template: book-theme
   title: Understanding Music Theory
@@ -107,7 +109,6 @@ site:
     logo_dark: images/logo-dark.svg
     logo_alt: Two beamed notes crossing a five-line musical staff
     logo_text: Understanding Music Theory
-    logo_url: /
     style: css/custom.css
     hide_authors: false
   actions:
@@ -117,5 +118,5 @@ site:
     - title: Book catalogue
       url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
-      url: https://github.com/QuadriviumPress/understandingMusicTheory/blob/main/SOURCES.md
+      url: /sources
 
