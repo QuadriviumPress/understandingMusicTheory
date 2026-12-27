@@ -1,30 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import process from 'node:process';
-import YAML from 'yaml';
+import { root, pages } from './verify-myst.mjs';
 
-const root = process.cwd();
-const required = ['myst.yml', 'index.md', '.github/workflows/ci.yml', '.github/workflows/deploy.yml', 'pwa/service-worker.js'];
-const missing = required.filter((file) => !fs.existsSync(path.join(root, file)));
-if (missing.length) throw new Error(`Missing required files: ${missing.join(', ')}`);
-
-const config = YAML.parse(fs.readFileSync(path.join(root, 'myst.yml'), 'utf8'));
 const errors = [];
-if (!config.project?.title) errors.push('project.title is required');
-if (!config.project?.short_title) errors.push('project.short_title is required');
-if (config.project?.open_access !== true) errors.push('project.open_access must be true');
-if (!config.project?.github) errors.push('project.github is required');
-if (!Array.isArray(config.project?.toc) || !config.project.toc.length) errors.push('project.toc must contain at least one page');
-
-function tocFiles(entries = []) {
-  return entries.flatMap((entry) => [entry.file, ...tocFiles(entry.children)].filter(Boolean));
-}
-
-const pages = tocFiles(config.project?.toc);
-for (const file of pages) {
-  if (!fs.existsSync(path.join(root, file))) errors.push(`Table-of-contents page does not exist: ${file}`);
-}
-
 const importedPages = pages.filter((file) => file.startsWith('chapters/') || file === 'front/introduction.md');
 if (importedPages.length !== 47) errors.push(`Expected 47 imported CNX pages; found ${importedPages.length}`);
 
