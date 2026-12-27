@@ -44,3 +44,25 @@ npm run import:cnx
 
 The importer requires Python 3 and Pandoc. See [SOURCES.md](SOURCES.md) for
 attribution, exact source revisions, licenses, and conversion notes.
+
+### Compact notation font
+
+The SVGs embed QPNotation, a subset of the Bravura font distributed with
+the locked VexFlow package. Its [SIL Open Font License](notation/Bravura-LICENSE.txt)
+and copyright notice accompany the subset. The original metrics still drive
+layout. Ordinary renders use the checked-in WOFF2 and need only Node.
+
+When a definition introduces new text, regenerate the complete character set
+from the definitions in a clean checkout. Use FontTools 4.61.1 and Brotli 1.2.0
+in the Python environment.
+
+```sh
+QP_FULL_FONT=1 npm run notation:render
+python3 scripts/subset-notation.py
+npm run notation:render
+npm run notation:check
+```
+
+Keep the final SVGs, coverage file and font together. Check the new glyphs
+in a browser before publishing. The intermediate full-font render is for
+building the subset only.

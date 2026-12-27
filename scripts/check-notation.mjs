@@ -26,7 +26,7 @@ for (const file of fs.readdirSync(path.join(root, 'images', 'notation'), { withF
   if (!/<svg\b/.test(svg) || !/viewBox=/.test(svg)) errors.push(`${file.name}: SVG needs an svg root and viewBox`);
   if (!/<svg\b[^>]*xmlns="http:\/\/www\.w3\.org\/2000\/svg"/.test(svg)) errors.push(`${file.name}: SVG needs the SVG XML namespace`);
   if (/<image\b|(?:href|src)=["']https?:\/\//.test(svg)) errors.push(`${file.name}: SVG must not embed raster or external content`);
-  if (!/@font-face\{font-family:Bravura;src:url\(data:font\/woff2/.test(svg)) errors.push(`${file.name}: SVG must embed the notation font`);
+  if (!/@font-face\{font-family:QPNotation;src:url\(data:font\/woff2/.test(svg)) errors.push(`${file.name}: SVG must embed the notation font`);
 }
 if (errors.length) throw new Error(errors.join('\n'));
 console.log(`Notation assets are valid; ${Object.keys(manifest.figures).length} raster figures are tracked.`);

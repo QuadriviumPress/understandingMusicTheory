@@ -1,5 +1,7 @@
 {
   "search": {
     "ch-01-the-staff": true
-  }
+  },
+  "maxWebBytes": 35000000,
+  "maxExportBytes": 1000000
 }

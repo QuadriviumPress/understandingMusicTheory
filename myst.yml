@@ -114,6 +114,8 @@ site:
     - title: Original CNX source
       url: https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/understandingMusicTheory/blob/main/SOURCES.md
 

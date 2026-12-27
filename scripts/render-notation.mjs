@@ -10,7 +10,10 @@ const definitionsDirectory = path.join(root, 'notation', 'definitions');
 const outputDirectory = path.join(root, 'images', 'notation');
 const namespace = 'http://www.w3.org/2000/svg';
 const bravuraSource = fs.readFileSync(path.join(root, 'node_modules', 'vexflow', 'build', 'esm', 'src', 'fonts', 'bravura.js'), 'utf8');
-const bravuraDataUri = bravuraSource.match(/export const Bravura = '([^']+)'/)?.[1];
+const fullFont = process.env.QP_FULL_FONT === '1';
+const coverage = fullFont ? null : new Set(fs.readFileSync('notation/coverage.txt', 'utf8'));
+const bravuraDataUri = fullFont ? bravuraSource.match(/export const Bravura = '([^']+)'/)?.[1]
+  : 'data:font/woff2;base64,' + fs.readFileSync('notation/qp-notation.woff2').toString('base64');
 if (!bravuraDataUri) throw new Error('Unable to load VexFlow Bravura font.');
 // Advance width and vertical extent of each SMuFL glyph in the Bravura font
 // VexFlow embeds, in font units. VexFlow sizes clefs, noteheads, accidentals,
@@ -114,6 +117,17 @@ function render(definition) {
     svg.prepend(element(dom.window.document, 'desc', { id: `${definition.id}-description` }, definition.alt));
     svg.prepend(element(dom.window.document, 'title', { id: `${definition.id}-title` }, definition.id.replaceAll('-', ' ')));
     definition.render({ VF, context, overlay: createOverlay(dom.window.document, svg) });
+    if (!fullFont) {
+      for (const text of svg.querySelectorAll('text')) {
+        for (const char of text.textContent) {
+          if (!coverage.has(char)) throw new Error('Refresh notation subset for ' + char + ' (see README)');
+        }
+      }
+      for (const node of [svg, ...svg.querySelectorAll('[font-family]')]) {
+        node.setAttribute('font-family', node.getAttribute('font-family').replaceAll('Bravura', 'QPNotation'));
+      }
+      svg.querySelector('style').textContent = svg.querySelector('style').textContent.replace('Bravura', 'QPNotation');
+    }
     return `<?xml version="1.0" encoding="UTF-8"?>\n${svg.outerHTML}\n`;
   } finally {
     globalThis.document = previousDocument;
