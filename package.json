@@ -11,9 +11,9 @@
   },
   "scripts": {
     "start": "myst start",
-    "build": "myst build --html && node scripts/setup-pwa.mjs && node scripts/check-site.mjs",
+    "build": "myst build --html && myst-tools pwa && myst-tools check-site",
     "verify": "node scripts/verify-book.mjs",
-    "check": "npm run verify && myst build --html --strict --check-links && node scripts/check-site.mjs",
+    "check": "npm run verify && myst build --html --strict --check-links && myst-tools check-site",
     "test": "npm run check",
     "import:cnx": "python3 scripts/import-cnx.py",
     "notation:audit": "node scripts/audit-notation.mjs --write",
@@ -24,7 +24,7 @@
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-tools": "2.3.0",
+    "@quadriviumpress/myst-tools": "2.4.0",
     "jsdom": "31.3.0",
     "vexflow": "5.12.0"
   }
