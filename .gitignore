@@ -1,8 +1,11 @@
+# Bindery defaults
 node_modules/
 _build/
 .myst/
 .env
 .env.*
 .DS_Store
-Thumbs.db
 npm-debug.log*
+# End Bindery defaults
+
+Thumbs.db
