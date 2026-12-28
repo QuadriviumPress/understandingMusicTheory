@@ -26,7 +26,7 @@ npm run notation:render
 - `npm test` is an alias of `npm run check`.
 - `import:cnx` and `notation:audit`, `notation:render`, and `notation:check` import and render music notation. They are not part of `verify`.
 - `devDependencies` also includes `jsdom` and `vexflow`.
-- `scripts/setup-pwa.mjs` uses theme color `#7b3f52` so the installed app matches this book's branding.
+- `myst-tools pwa` uses theme color `#7b3f52` so the installed app matches this book's branding.
 - `package.json` `license` is `MIT` for the tooling. The textbook content license is `CC-BY-2.0` in `myst.yml`.
 
 ## Presentation gap
@@ -35,7 +35,7 @@ Chapters do not use `{exercise}` or `{solution}`. Notation is rendered by the `n
 
 ## Published site checks
 
-Both `build` and `check` run `scripts/check-site.mjs`. Keep the published
+Both `build` and `check` run `myst-tools check-site`. Keep the published
 page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
-For reviewed JPEG photographs, `node scripts/web-photos.mjs images/photo.jpg`
+For reviewed JPEG photographs, `npx myst-tools photos images/photo.jpg`
 writes a sibling AVIF. Preserve the original and its attribution.

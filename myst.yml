@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   id: understanding-music-theory
   title: Understanding Music Theory
@@ -26,15 +28,6 @@ project:
     headings: true
     figure: true
     table: true
-  # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the
-  # page is fine in a browser. Internal links and missing files still fail.
-  error_rules:
-    - rule: link-resolves
-      severity: ignore
-      keys:
-        - "{http,https}://**"
-    - rule: doi-link-valid
-      severity: ignore
   toc:
     - file: index.md
     - file: front/introduction.md
@@ -101,7 +94,6 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: Understanding Music Theory
   options:
     favicon: images/favicon.svg
@@ -114,9 +106,4 @@ site:
   actions:
     - title: Original CNX source
       url: https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
 
