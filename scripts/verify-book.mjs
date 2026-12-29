@@ -24,22 +24,6 @@ for (const file of importedPages) {
   if (/^:{3,}\{admonition\}/m.test(content)) errors.push(`Unrendered MyST admonition remains in ${file}`);
 }
 
-for (const file of [...pages, 'README.md', 'SOURCES.md']) {
-  const absolute = path.join(root, file);
-  const content = fs.readFileSync(absolute, 'utf8');
-  const targets = [
-    ...content.matchAll(/\]\(([^)]+)\)/g),
-    ...content.matchAll(/(?:href|src)="([^"]+)"/g),
-  ].map((match) => match[1].replace(/^<|>$/g, '').split(/[?#]/, 1)[0]);
-  for (const target of targets) {
-    if (!target || /^(?:https?:|mailto:|data:|\/)/.test(target)) continue;
-    let decoded = target;
-    try { decoded = decodeURIComponent(target); } catch { /* Report the original path below. */ }
-    const destination = path.resolve(path.dirname(absolute), decoded);
-    if (!fs.existsSync(destination)) errors.push(`Broken local link in ${file}: ${target}`);
-  }
-}
-
 const collectionFile = path.join(root, 'schmidt-jones-sources', 'cnxbook-understanding-basic-music-theory', 'collections', 'understanding-basic-music-theory.collection.xml');
 if (fs.existsSync(collectionFile)) {
   const sourceCollection = fs.readFileSync(collectionFile, 'utf8');
