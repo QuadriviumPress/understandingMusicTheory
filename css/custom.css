@@ -257,3 +257,7 @@ html.dark {
 html.dark article :is(.problem, .solution, blockquote blockquote) {
   background: rgb(255 255 255 / 6%);
 }
+
+/* Bindery media styles */
+
+/* End Bindery media styles */

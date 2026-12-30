@@ -30,6 +30,8 @@ npm run notation:render
 
 ## Intentional differences
 
+- Print exports: `build:exports`, `build:pdf`, `build:docx`.
+
 - `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify-book.mjs`) holds the checks that only this book needs: the CNX modules, page licenses and conversion residue.
 - `npm test` is an alias of `npm run check`.
 - `import:cnx` and `notation:audit`, `notation:render`, and `notation:check` import and render music notation. They are not part of `verify`.

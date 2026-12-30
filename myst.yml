@@ -17,6 +17,12 @@ project:
   license: CC-BY-2.0
   open_access: true
   github: QuadriviumPress/understandingMusicTheory
+  thumbnail: images/social-card.png
+  subject: Music
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   keywords:
     - music theory
     - music notation
@@ -28,6 +34,136 @@ project:
     headings: true
     figure: true
     table: true
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/understanding-music-theory.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/understanding-music-theory.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/understanding-music-theory.pdf
+      articles:
+        - file: front/introduction.md
+          level: 0
+        - title: "Part I \u2014 Reading Music: Pitch"
+          level: -1
+        - file: chapters/ch-01-the-staff.md
+          level: 0
+        - file: chapters/ch-02-clef.md
+          level: 0
+        - file: chapters/ch-03-pitch-sharp-flat-and-natural-notes.md
+          level: 0
+        - file: chapters/ch-04-key-signature.md
+          level: 0
+        - file: chapters/ch-05-enharmonic-spelling.md
+          level: 0
+        - title: "Part II \u2014 Reading Music: Time and Expression"
+          level: -1
+        - file: chapters/ch-06-duration-note-lengths-in-written-music.md
+          level: 0
+        - file: chapters/ch-07-duration-rest-length.md
+          level: 0
+        - file: chapters/ch-08-time-signature.md
+          level: 0
+        - file: chapters/ch-09-meter.md
+          level: 0
+        - file: chapters/ch-10-pickup-notes-and-measures.md
+          level: 0
+        - file: chapters/ch-11-dots-ties-and-borrowed-divisions.md
+          level: 0
+        - file: chapters/ch-12-syncopation.md
+          level: 0
+        - file: chapters/ch-13-tempo.md
+          level: 0
+        - file: chapters/ch-14-repeats-and-other-musical-road-map-signs.md
+          level: 0
+        - file: chapters/ch-15-dynamics-and-accents.md
+          level: 0
+        - file: chapters/ch-16-articulation.md
+          level: 0
+        - title: "Part III \u2014 The Elements of Music"
+          level: -1
+        - file: chapters/ch-17-rhythm.md
+          level: 0
+        - file: chapters/ch-18-timbre.md
+          level: 0
+        - file: chapters/ch-19-melody.md
+          level: 0
+        - file: chapters/ch-20-texture.md
+          level: 0
+        - file: chapters/ch-21-harmony.md
+          level: 0
+        - file: chapters/ch-22-counterpoint.md
+          level: 0
+        - file: chapters/ch-23-range.md
+          level: 0
+        - file: chapters/ch-24-classifying-music.md
+          level: 0
+        - title: "Part IV \u2014 Sound and Acoustics"
+          level: -1
+        - file: chapters/ch-25-acoustics-for-music-theory.md
+          level: 0
+        - file: chapters/ch-26-standing-waves-and-musical-instruments.md
+          level: 0
+        - file: chapters/ch-27-harmonic-series-i-timbre-and-octaves.md
+          level: 0
+        - title: "Part V \u2014 Notes, Keys, and Scales"
+          level: -1
+        - file: chapters/ch-28-octaves-and-the-major-minor-tonal-system.md
+          level: 0
+        - file: chapters/ch-29-half-steps-and-whole-steps.md
+          level: 0
+        - file: chapters/ch-30-major-keys-and-scales.md
+          level: 0
+        - file: chapters/ch-31-minor-keys-and-scales.md
+          level: 0
+        - file: chapters/ch-32-interval.md
+          level: 0
+        - file: chapters/ch-33-harmonic-series-ii-harmonics-intervals-and-instruments.md
+          level: 0
+        - file: chapters/ch-34-the-circle-of-fifths.md
+          level: 0
+        - file: chapters/ch-35-scales-that-are-not-major-or-minor.md
+          level: 0
+        - title: "Part VI \u2014 Harmony and Form"
+          level: -1
+        - file: chapters/ch-36-triads.md
+          level: 0
+        - file: chapters/ch-37-naming-triads.md
+          level: 0
+        - file: chapters/ch-38-consonance-and-dissonance.md
+          level: 0
+        - file: chapters/ch-39-beyond-triads-naming-other-chords.md
+          level: 0
+        - file: chapters/ch-40-beginning-harmonic-analysis.md
+          level: 0
+        - file: chapters/ch-41-cadence.md
+          level: 0
+        - file: chapters/ch-42-form.md
+          level: 0
+        - title: "Part VII \u2014 Musicianship Challenges"
+          level: -1
+        - file: chapters/ch-43-ear-training.md
+          level: 0
+        - file: chapters/ch-44-tuning-systems.md
+          level: 0
+        - file: chapters/ch-45-modes-and-ragas.md
+          level: 0
+        - file: chapters/ch-46-transposition-changing-keys.md
+          level: 0
   abbreviations:
     TT: tritone
   toc:
@@ -110,3 +246,10 @@ site:
     - title: Original CNX source
       url: https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory
 
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/understandingMusicTheory/issues/new?labels=correction
