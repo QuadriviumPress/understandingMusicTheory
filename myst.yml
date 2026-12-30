@@ -28,6 +28,8 @@ project:
     headings: true
     figure: true
     table: true
+  abbreviations:
+    TT: tritone
   toc:
     - file: index.md
     - file: front/introduction.md
@@ -96,6 +98,7 @@ project:
 site:
   title: Understanding Music Theory
   options:
+    outline_maxdepth: 2
     favicon: images/favicon.svg
     logo: images/logo.svg
     logo_dark: images/logo-dark.svg
