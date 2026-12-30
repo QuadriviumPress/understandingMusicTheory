@@ -41,3 +41,9 @@ Theory* and its shorter predecessor, *Introduction to Music Theory*. The source
 material is available under Creative Commons Attribution licenses; details and
 conversion notes are recorded in [Sources and Attribution](SOURCES.md).
 
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
