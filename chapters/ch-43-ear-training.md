@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12401/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose a familiar interval and sing it from several starting pitches. Check each attempt against an instrument.
+```
+
 *Ear training develops the basic listening skills of the music student. Here are some suggestions for developing the various ear training skills, including a downloadable game to play.*
 
 ## What is Ear Training?

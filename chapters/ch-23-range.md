@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12381/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the highest and lowest pitches with the region used most often. How do these descriptions differ?
+```
+
 *Each type of voice and musical instrument has a characteristic pitch range.*
 
 ## Introduction

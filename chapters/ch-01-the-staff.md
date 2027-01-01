@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10880/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Draw a five-line staff. Add one note in a space and another on a ledger line. What does each position tell you before you add a clef?
+```
+
 *Western music is usually written on a staff.*
 
 People were talking long before they invented writing. People were also making music long before anyone wrote any music down. Some musicians still play \"by ear\" (without written music), and some music traditions rely more on improvisation and/or \"by ear\" learning. But written music is very useful, for many of the same reasons that written words are useful. Music is easier to study and share if it is written down. [Western music](ch-24-classifying-music.md) specializes in long, complex pieces for large groups of musicians singing or playing parts exactly as a composer intended. Without written music, this would be too difficult. Many different types of music notation have been invented, and some, such as [tablature](https://cnx.org/content/m11905), are still in use. By far the most widespread way to write music, however, is on a *staff*. In fact, this type of written music is so ubiquitous that it is called *common notation*.

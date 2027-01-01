@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-39-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Separate the triad from the added chord tones. Which part of the chord symbol accounts for each pitch?
+```
+
 *The name of a chord is determined by the relationship to the tonic of every note in the chord.*
 
 ## Introduction

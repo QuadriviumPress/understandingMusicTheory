@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11654/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Separate simultaneous pitches from successive ones. Which changes create a new harmony?
+```
+
 *An introduction to one of the basic elements of music.*
 
 When you have more than one [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md) sounding at the same time in music, the result is *harmony*. Harmony is one of the basic elements of music, but it is not as basic as some other elements, such as [rhythm](ch-17-rhythm.md) and [melody](ch-19-melody.md). You can have music that is just rhythms, with no pitches at all. You can also have music that is just a single melody, or just a melody with rhythm accompaniment.

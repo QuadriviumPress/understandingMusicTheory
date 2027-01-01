@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-08-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare two-four and six-eight time. How many written eighth notes fit in each measure?
+```
+
 *The time signature on a musical staff tells you the meter of the music by defining both the number of beats in a measure and the type of note that fills one beat.*
 
 In [common notation](ch-01-the-staff.md), the *time signature* appears at the beginning of a piece of music, right after the [key signature](ch-04-key-signature.md). Unlike the key signature, which is on every [staff](ch-01-the-staff.md), the time signature will not appear again in the music unless the meter changes. The [meter](ch-09-meter.md) of a piece is a repetitive rhythmic pulse that underlies the music. The time signature is the symbol that tells you what meter is being used in a piece of music and what [types of note](ch-06-duration-note-lengths-in-written-music.md)) are being used to write it out.

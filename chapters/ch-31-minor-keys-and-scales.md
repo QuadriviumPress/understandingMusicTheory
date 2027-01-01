@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-31-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare natural and harmonic minor from the same tonic. Which scale degree changes?
+```
+
 *The interval pattern for minor scales is different from that of major scales. Every minor key shares a key signature with its relative major. There are three common types of minor scales: natural minor, melodic minor, and harmonic minor. Jazz also commonly uses a "dorian minor".*
 
 ## Music in a Minor Key

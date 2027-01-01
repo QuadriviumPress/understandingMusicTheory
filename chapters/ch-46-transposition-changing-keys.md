@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-46-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Transpose a short scale exercise to a new tonic. Check that both the interval pattern and the scale degrees survive.
+```
+
 *Transposition, or changing the key of a piece of music, can be useful and is sometimes necessary to make music more singable or playable. Music is transposed by raising or lowering every note by the same interval.*
 
 Changing the [key](ch-30-major-keys-and-scales.md) of a piece of music is called *transposing* the music. Music in a [major key](ch-30-major-keys-and-scales.md) can be transposed to any other major key; music in a [minor key](ch-31-minor-keys-and-scales.md) can be transposed to any other minor key. (Changing a piece from minor to major or vice-versa requires many more changes than simple transposition.) A piece will also sound higher or lower once it is transposed. There are some ways to avoid having to do the transposition yourself, but learning to transpose can be very useful for performers, composers, and arrangers.

@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11646/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Separate the underlying beat from the rhythm above it. Which layer can stay steady through a rest?
+```
+
 *An introduction to the basic element of music called rhythm, with some definitions.*
 
 Rhythm, [melody](ch-19-melody.md), [harmony](ch-21-harmony.md), [timbre](ch-18-timbre.md), and [texture](ch-20-texture.md) are the essential aspects of a musical performance. They are often called the basic elements of music. The main purpose of music theory is to describe various pieces of music in terms of their similarities and differences in these elements, and music is usually grouped into genres based on similarities in all or most elements. It\'s useful, therefore, to be familiar with the terms commonly used to describe each element. Because harmony is the most highly developed aspect of [Western music](ch-24-classifying-music.md), music theory tends to focus almost exclusively on melody and harmony. Music does not have to have harmony, however, and some music doesn\'t even have melody. So perhaps the other three elements can be considered the most basic components of music.

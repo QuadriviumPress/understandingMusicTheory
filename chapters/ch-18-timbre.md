@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11059/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Imagine two instruments sustaining the same pitch at equal loudness. What other cues could distinguish them?
+```
+
 *A short introduction to the basic element of music known as "color" or "timbre".*
 
 One of the basic elements of music is called *color*, or *timbre* (pronounced \"TAM-ber\"). Timbre describes all of the aspects of a musical sound that do not have anything to do with the sound\'s [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md), [loudness](ch-15-dynamics-and-accents.md), or [length](ch-06-duration-note-lengths-in-written-music.md). In other words, if a [flute](https://cnx.org/content/m12603) plays a note, and then an [oboe](https://cnx.org/content/m12615) plays the same note, for the same length of time, at the same loudness, you can still easily distinguish between the two sounds, because a flute sounds different from an oboe. This difference is in the timbre of the sounds.

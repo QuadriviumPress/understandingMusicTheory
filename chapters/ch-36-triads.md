@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-36-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Rearrange three chord tones into stacked thirds. Which note becomes the root?
+```
+
 *Triads are basic three-note chords built of thirds. They can be in root position, first inversion, or second inversion.*
 
 [Harmony](ch-21-harmony.md) in [Western music](ch-24-classifying-music.md) is based on triads. *Triads* are simple three-note [chords](ch-21-harmony.md) built of [thirds](ch-32-interval.md).

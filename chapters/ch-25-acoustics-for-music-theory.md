@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m13246/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Trace a sound from its vibrating source through the surrounding medium to a listener.
+```
+
 *For adults, a short review of the physics underlying music theory.*
 
 ## Music is Organized Sound Waves

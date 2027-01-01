@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-26-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Sketch the simplest standing wave on a string fixed at both ends. Label its stationary points.
+```
+
 *For middle school and up, an explanation of how standing waves in musical instruments produce sounds with particular pitches and timbres.*
 
 ## What is a Standing Wave?

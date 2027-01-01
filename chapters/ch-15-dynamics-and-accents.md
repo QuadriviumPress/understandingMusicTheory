@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11649/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Distinguish a gradual increase in loudness from a single accented attack. How would you mark each?
+```
+
 *An overview of the musical terms related to the dynamics, or loudness, of music, including accents.*
 
 ## Dynamics

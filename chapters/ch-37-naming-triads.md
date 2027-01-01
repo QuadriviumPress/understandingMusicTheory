@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-37-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Keep a triad’s root and fifth fixed while lowering its major third by a half step. How does its name change?
+```
+
 *The name of a chord depends on the intervals between its notes when the chord is in root position.*
 
 The [position](ch-36-triads.md) that a chord is in does make a difference in how it sounds, but it is a fairly small difference. [Listen](../images/cnx/734a1d6340d86d53f191ebc1ff4bb448e9ce8d2f.midi) to a G major chord in three different positions.

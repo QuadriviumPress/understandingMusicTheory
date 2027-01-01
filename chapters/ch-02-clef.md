@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-02-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Find middle C in both treble and bass clefs. Count its distance from the nearest staff line in each.
+```
+
 *The clef symbol on a musical staff tells you which pitches belong on the lines and spaces of that staff.*
 
 ## Treble Clef and Bass Clef

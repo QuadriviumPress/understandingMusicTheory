@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-29-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Find two neighboring white keys with no black key between them. How large is the step?
+```
+
 *The pitch of a note is how high or low it sounds. The distance between two pitches can be measured in half steps and whole steps.*
 
 The *pitch* of a note is how high or low it sounds. Musicians often find it useful to talk about how much higher or lower one note is than another. This distance between two pitches is called the *interval* between them. In [Western music](ch-24-classifying-music.md), the small interval from one note to the next closest note higher or lower is called a *half step* or *semi-tone*.

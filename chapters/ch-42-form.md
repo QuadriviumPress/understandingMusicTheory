@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-42-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Assign letters to repeated and contrasting sections. Explain what counts as a varied return.
+```
+
 *A basic introduction to recognizing form in music.*
 
 ## Form is the Basic Structure

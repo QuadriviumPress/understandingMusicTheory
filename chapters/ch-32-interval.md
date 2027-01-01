@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-32-practice) · [Summary](#review-32-summary)
 
+```{tip} As you read
+:class: qp-chapter
+
+Name an interval by counting letter names first, then use half steps to determine its quality.
+```
+
 *The distance between two pitches is the interval between them. The name of an interval depends both on how the notes are written and the actual distance between the notes as measured in half steps.*
 
 ## The Distance Between Pitches

@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-06-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Build the duration of one whole note in three different ways. Keep the total constant.
+```
+
 *In standard music notation, the duration (time length) of a particular note is defined by how long it lasts compared to a whole note.*
 
 ## The Shape of a Note

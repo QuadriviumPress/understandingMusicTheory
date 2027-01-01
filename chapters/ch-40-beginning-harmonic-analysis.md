@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-40-practice) · [Further study](#review-40-further)
 
+```{tip} As you read
+:class: qp-chapter
+
+Identify the key before assigning a Roman numeral. How would the same chord function in a different key?
+```
+
 *An introduction to chord relationships within a particular key.*
 
 ## Introduction

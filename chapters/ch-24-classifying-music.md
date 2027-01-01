@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Further study](#review-24-further)
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose two ways to classify the same performance. What does each category emphasize?
+```
+
 *An explanation of some of the terms used to classify music.*
 
 One of the first things needed when you begin the study of any subject is a little introduction to the \"lingo.\" Since music is such a huge subject, some of the words used to talk about it are the terms that divide it up into smaller subjects, the way science is divided into biology, physics, and so on. So here are a few terms that may be useful if you are wondering what kind of music you want to learn more about.

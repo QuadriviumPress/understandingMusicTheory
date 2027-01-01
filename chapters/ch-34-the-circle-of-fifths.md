@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-34-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Move one step clockwise around the circle. Compare the two key signatures and name the change.
+```
+
 *Picturing a circle of fifths can help you identify key signatures, find related keys, and remember the order of sharps and flats in key signatures.*
 
 ## Related Keys

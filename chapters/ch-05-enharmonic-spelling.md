@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-05-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Name a black piano key two ways. Which spelling preserves the letter sequence of a scale?
+```
+
 *An explanation of notes, chords, keys, and scales that are written differently but sound the same.*
 
 ## Enharmonic Notes

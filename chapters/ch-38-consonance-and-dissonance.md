@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11953/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare a tense interval in isolation with the same interval moving toward a resolution. What does the context add?
+```
+
 *Consonance and dissonance are musical terms describing whether combinations of notes sound good together or not.*
 
 Notes that sound good together when played at the same time are called *consonant*. Chords built only of consonances sound pleasant and \"stable\"; you can listen to one for a long time without feeling that the music needs to change to a different chord. Notes that are *dissonant* can sound harsh or unpleasant when played at the same time. Or they may simply feel \"unstable\"; if you hear a chord with a dissonance in it, you may feel that the music is pulling you towards the chord that *resolves* the dissonance. Obviously, what seems pleasant or unpleasant is partly a matter of opinion. This discussion only covers consonance and dissonance in [Western](ch-24-classifying-music.md) music.

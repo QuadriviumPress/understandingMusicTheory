@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-07-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Replace a note with a rest of equal duration. Tap the beat through the silence.
+```
+
 *In standard music notation, rests of different lengths have different shapes.*
 
 A *rest* stands for a silence in music. For each kind of [note](ch-06-duration-note-lengths-in-written-music.md), there is a written rest of the same length.

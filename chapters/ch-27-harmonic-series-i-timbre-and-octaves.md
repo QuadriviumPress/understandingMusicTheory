@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-27-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the first, second and fourth harmonics. Which pairs are separated by one octave?
+```
+
 *Musical basics, like octaves and the timbre of a note, come from the harmonic series.*
 
 ## Introduction

@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11884/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare two notes joined by a slur with two marked staccato. Describe the space between sounds.
+```
+
 *An introduction to the most common musical articulation markings.*
 
 ## What is Articulation?

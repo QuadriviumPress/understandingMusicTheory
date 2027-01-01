@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-45-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Identify one feature of a raga that a list of pitches alone cannot describe.
+```
+
 *Many musical traditions, in history as well as in the modern world, are based on modes or ragas rather than on major and minor scales.*
 
 ## Introduction

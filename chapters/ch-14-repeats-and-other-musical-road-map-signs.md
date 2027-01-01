@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12805/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Trace a path through first and second endings. Mark which measures you visit only once.
+```
+
 *Here are the symbols used in common music notation that tell you to do something other than go on to the next written measure.*
 
 Repetition, either exact or with small or large variations, is one of the basic organizing principles of music. Repeated [notes](ch-06-duration-note-lengths-in-written-music.md), [motifs](ch-19-melody.md), [phrases](ch-19-melody.md), [melodies](ch-19-melody.md), [rhythms](ch-17-rhythm.md), [chord progressions](ch-21-harmony.md), and even entire repeated sections in the overall [form](ch-42-form.md), are all very crucial in helping the listener make sense of the music. So good music is surprisingly repetitive!

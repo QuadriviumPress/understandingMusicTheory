@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11634/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Follow each independent line in turn. Where do the voices move in opposite directions?
+```
+
 *A basic introduction to the element of music called counterpoint, with some useful terms.*
 
 ## Introduction

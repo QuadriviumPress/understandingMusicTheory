@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-13-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Double the tempo without changing the note values. What happens to the elapsed time?
+```
+
 *An introduction to the basic element of music called tempo, with some useful terms.*
 
 The *tempo* of a piece of music is its speed. There are two ways to specify a tempo. Metronome markings are absolute and specific. Other tempo markings are verbal descriptions which are more relative and subjective. Both types of markings usually appear above the staff, at the beginning of the piece, and then at any spot where the tempo changes. Markings that ask the player to deviate slightly from the main tempo, such as ritardando may appear either above or below the staff.

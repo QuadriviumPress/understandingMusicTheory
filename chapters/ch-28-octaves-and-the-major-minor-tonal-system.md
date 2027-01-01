@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-28-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Find two pitches that share a letter name one octave apart. How do their frequencies compare?
+```
+
 *Introduces the relationship between frequency, octaves, major, minor, and chromatic scales, and tonal music.*
 
 ## Where Octaves Come From

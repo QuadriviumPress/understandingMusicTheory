@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-35-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the number and arrangement of steps in two unfamiliar scales. What makes each distinctive?
+```
+
 *There are many musical scales that cannot be classified as major or minor, including chromatic, whole-tone, pentatonic, blues, and various scales common to Non-Western music.*
 
 ## Introduction

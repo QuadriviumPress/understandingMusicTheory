@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-04-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Identify the altered letters in a key signature. Check whether those alterations apply in another octave.
+```
+
 *The key signature at the beginning of a musical staff lists the sharps or flats in the key.*
 
 The key signature appears right after the [clef](ch-02-clef.md) symbol on the [staff](ch-01-the-staff.md). In common notation, **clef and key signature are the only symbols that normally appear on every staff. They appear so often because they are such important symbols; they tell you what note is found on each line and space of the staff.** This can change from one piece of music to another, so the musician must know the clef and key signature in order to read the music correctly; in a way, the written music is a coded message, with each note standing for a sound with a particular [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md), and the clef and key signature are the key that tell you how to decode this particular message. (For an explanation of why things are done this way, please see [how to read music](https://cnx.org/content/m43040#eip-216).)

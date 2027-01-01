@@ -30,6 +30,34 @@ In a Practice block, answer the question before scrolling down to the solution.
 | name chords and analyze progressions | [Triads](chapters/ch-36-triads.md) |
 | develop your ear and practical fluency | [Ear Training](chapters/ch-43-ear-training.md) |
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} How many spaces lie between the five lines of one staff?
+:class: dropdown qp-review
+
+Four. Each adjacent pair of lines encloses one space. Count from the bottom line upward.
+
+[Review the staff](chapters/ch-01-the-staff.md)
+```
+
+```{admonition} Can two written pitches have different names but share a piano key?
+:class: dropdown qp-review
+
+Yes. F sharp and G flat use the same key on a standard piano. Their spellings indicate different relationships to the surrounding notes.
+
+[Review enharmonic spelling](chapters/ch-05-enharmonic-spelling.md)
+```
+
+```{admonition} How many quarter notes fill one complete measure in three-four time?
+:class: dropdown qp-review
+
+Three. The lower number specifies the quarter note as the unit, and the upper number gives the number of units per measure.
+
+[Review time signatures](chapters/ch-08-time-signature.md)
+```
+
 ## What you will find
 
 The lessons combine explanation, score examples, short listening files, worked

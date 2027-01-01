@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-11-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Lengthen a note by half its value using a dot, then express the same duration with a tie.
+```
+
 *In written music, standard note lengths are always halves (or halves of halves, and so on) of other note lengths. To get any other note length, dots, ties, or borrowed divisions must be used.*
 
 A half note is half the length of a whole note; a quarter note is half the length of a half note; an eighth note is half the length of a quarter note, and so on. (See [Duration:Note Length](ch-06-duration-note-lengths-in-written-music.md).) The same goes for rests. (See [Duration: Rest Length](ch-07-duration-rest-length.md).) But what if you want a note (or rest) length that isn\'t half of another note (or rest) length?

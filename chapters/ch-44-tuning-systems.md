@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Further study](#review-44-further)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare a pure fifth with an equally tempered fifth. Why might a tuning system compromise on interval size?
+```
+
 *An overview of music tuning systems*
 
 ## Introduction

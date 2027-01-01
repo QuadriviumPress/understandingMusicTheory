@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12717/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Count the missing beats in a pickup measure. Compare them with the duration of the final measure.
+```
+
 *A shortened first measure of a piece of music is called a pickup measure. Notes that begin a phrase shortly before a strong downbeat are also called pickup notes.*
 
 ## Pickup Measures

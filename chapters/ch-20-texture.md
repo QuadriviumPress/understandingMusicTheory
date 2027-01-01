@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11645/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Count independent melodic lines rather than performers. How would a group singing in unison count?
+```
+
 *A short introduction to the basic element of music called texture.*
 
 ## Introduction

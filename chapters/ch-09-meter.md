@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12405/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Group six pulses into two beats and then three. Where do the accents move?
+```
+
 *The meter of a piece of music is the repetitive arrangement of strong and weak pulses in the rhythm. Young children can be encouraged to recognize and classify meters even before they learn about time signatures and reading music.*
 
 ## What is Meter?

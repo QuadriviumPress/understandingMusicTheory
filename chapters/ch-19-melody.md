@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11647/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Sketch a melodic contour using only upward, downward and repeated motion. What information did you leave out?
+```
+
 *An introduction to the basic element of music called melody, with some useful definitions.*
 
 ## Introduction

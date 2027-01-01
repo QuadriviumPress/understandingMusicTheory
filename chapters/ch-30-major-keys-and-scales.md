@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-30-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Build a major scale from a new starting pitch. Check the positions of its two half steps.
+```
+
 *A scale is a list of all the notes in a key. Major scales all follow the same interval pattern.*
 
 The simple, sing-along, nursery rhymes and folk songs we learn as children; the \"catchy\" tunes used in advertising jingles; the cheerful, toe-tapping pop and rock we dance to; the uplifting sounds of a symphony: most music in a major key has a bright sound that people often describe as cheerful, inspiring, exciting, or just plain fun.

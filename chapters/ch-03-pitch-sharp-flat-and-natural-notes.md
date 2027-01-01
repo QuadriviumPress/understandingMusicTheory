@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10943/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Mark the end of the measure containing an accidental. Which later notes does it affect?
+```
+
 *In standard notation, a sharp symbol raises the pitch of the natural note by a half-step; a flat symbol lowers it by a half-step.*
 
 The *pitch* of a note is how high or low it sounds. Pitch depends on the [frequency](ch-25-acoustics-for-music-theory.md) of the [fundamental](https://cnx.org/content/m11118#p1c) sound wave of the note. The higher the frequency of a sound wave, and the shorter its [wavelength](ch-25-acoustics-for-music-theory.md), the higher its pitch sounds. But musicians usually don\'t want to talk about wavelengths and frequencies. Instead, they just give the different pitches different letter names: A, B, C, D, E, F, and G. These seven letters name all the *natural* notes (on a keyboard, that\'s all the white keys) within one octave. (When you get to the eighth natural note, you start the next [octave](ch-28-octaves-and-the-major-minor-tonal-system.md) on another A.)

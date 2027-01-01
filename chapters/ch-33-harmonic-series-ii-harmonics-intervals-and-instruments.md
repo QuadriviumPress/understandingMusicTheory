@@ -10,6 +10,12 @@ source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-the
 
 [Practice](#review-33-practice)
 
+```{tip} As you read
+:class: qp-chapter
+
+Compare the frequency ratios of neighboring harmonics. What happens to the intervals higher in the series?
+```
+
 *The interval between two notes is related to the ratio of the frequencies of the two pitches. A notated harmonic series can show the relationship between frequency and interval. The timbre of an instrument is determined by the relative strengths of the harmonics in each note.*
 
 ## Frequency and Interval

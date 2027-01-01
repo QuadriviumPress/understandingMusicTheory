@@ -8,6 +8,12 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11644/index.cnxml"
 ---
 
+```{tip} As you read
+:class: qp-chapter
+
+Tap an even pulse while accenting the spaces between beats. Which accents conflict with the meter?
+```
+
 *An explanation with examples of the musical rhythm concept called syncopation.*
 
 A *syncopation* or *syncopated rhythm* is any [rhythm](ch-17-rhythm.md) that puts an emphasis on a [beat](ch-08-time-signature.md), or a subdivision of a beat, that is not usually emphasized. One of the most obvious features of [Western](ch-24-classifying-music.md) music, to be heard in most everything from Bach to blues, is a strong, steady beat that can easily be grouped evenly into [measures](ch-08-time-signature.md). (In other words, each measure has the same number of beats, and you can hear the measures in the music because the first beat of the measure is the strongest. See [Time Signature](ch-08-time-signature.md) and [Meter](ch-09-meter.md) for more on this.) This makes it easy for you to dance or clap your hands to the music. But music that follows the same rhythmic pattern all the time can get pretty boring. Syncopation is one way to liven things up. The music can suddenly emphasize the weaker beats of the measure, or it can even emphasize notes that are not on the beat at all. For example, [listen](../images/cnx/0f79ccfabf160936e8db7de8eb5cd8b212875d37.midi) to the melody in the referenced item.
