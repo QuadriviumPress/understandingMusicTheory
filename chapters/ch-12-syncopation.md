@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-12-syncopation.pdf
+    title: Download lesson PDF
+    static: true
 title: "Syncopation"
 description: "An explanation with examples of the musical rhythm concept called syncopation."
 authors:

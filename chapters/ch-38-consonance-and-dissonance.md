@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-38-consonance-and-dissonance.pdf
+    title: Download lesson PDF
+    static: true
 title: "Consonance and Dissonance"
 description: "Consonance and dissonance are musical terms describing whether combinations of notes sound good together or not."
 authors:

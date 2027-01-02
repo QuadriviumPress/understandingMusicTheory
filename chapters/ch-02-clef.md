@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02-clef.pdf
+    title: Download lesson PDF
+    static: true
 title: "Clef"
 description: "The clef symbol on a musical staff tells you which pitches belong on the lines and spaces of that staff."
 authors:

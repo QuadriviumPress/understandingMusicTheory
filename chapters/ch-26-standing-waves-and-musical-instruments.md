@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-26-standing-waves-and-musical-instruments.pdf
+    title: Download lesson PDF
+    static: true
 title: "Standing Waves and Musical Instruments"
 description: "For middle school and up, an explanation of how standing waves in musical instruments produce sounds with particular pitches and timbres."
 authors:

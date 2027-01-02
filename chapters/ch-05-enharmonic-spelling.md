@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-05-enharmonic-spelling.pdf
+    title: Download lesson PDF
+    static: true
 title: "Enharmonic Spelling"
 description: "An explanation of notes, chords, keys, and scales that are written differently but sound the same."
 authors:

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-43-ear-training.pdf
+    title: Download lesson PDF
+    static: true
 title: "Ear Training"
 description: "Ear training develops the basic listening skills of the music student. Here are some suggestions for developing the various ear training skills, including a downloadable game to play."
 authors:

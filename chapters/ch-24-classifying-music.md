@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-24-classifying-music.pdf
+    title: Download lesson PDF
+    static: true
 title: "Classifying Music"
 description: "An explanation of some of the terms used to classify music."
 authors:

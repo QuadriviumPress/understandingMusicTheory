@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-11-dots-ties-and-borrowed-divisions.pdf
+    title: Download lesson PDF
+    static: true
 title: "Dots, Ties, and Borrowed Divisions"
 description: "In written music, standard note lengths are always halves (or halves of halves, and so on) of other note lengths. To get any other note length, dots, ties, or borrowed divisions must be used."
 authors:

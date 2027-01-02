@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-30-major-keys-and-scales.pdf
+    title: Download lesson PDF
+    static: true
 title: "Major Keys and Scales"
 description: "A scale is a list of all the notes in a key. Major scales all follow the same interval pattern."
 authors:

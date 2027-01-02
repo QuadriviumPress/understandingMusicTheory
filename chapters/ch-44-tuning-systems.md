@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-44-tuning-systems.pdf
+    title: Download lesson PDF
+    static: true
 title: "Tuning Systems"
 description: "An overview of music tuning systems"
 authors:

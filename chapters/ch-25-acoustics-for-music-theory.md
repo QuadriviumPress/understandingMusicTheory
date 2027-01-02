@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-25-acoustics-for-music-theory.pdf
+    title: Download lesson PDF
+    static: true
 title: "Acoustics for Music Theory"
 description: "For adults, a short review of the physics underlying music theory."
 authors:

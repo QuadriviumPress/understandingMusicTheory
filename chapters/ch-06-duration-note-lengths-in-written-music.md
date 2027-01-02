@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-06-duration-note-lengths-in-written-music.pdf
+    title: Download lesson PDF
+    static: true
 title: "Duration: Note Lengths in Written Music"
 description: "In standard music notation, the duration (time length) of a particular note is defined by how long it lasts compared to a whole note."
 authors:

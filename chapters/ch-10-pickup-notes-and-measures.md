@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-10-pickup-notes-and-measures.pdf
+    title: Download lesson PDF
+    static: true
 title: "Pickup Notes and Measures"
 description: "A shortened first measure of a piece of music is called a pickup measure. Notes that begin a phrase shortly before a strong downbeat are also called pickup notes."
 authors:

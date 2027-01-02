@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-32-interval.pdf
+    title: Download lesson PDF
+    static: true
 title: "Interval"
 description: "The distance between two pitches is the interval between them. The name of an interval depends both on how the notes are written and the actual distance between the notes as measured in half steps."
 authors:

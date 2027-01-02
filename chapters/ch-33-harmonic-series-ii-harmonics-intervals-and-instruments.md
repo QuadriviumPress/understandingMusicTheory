@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-33-harmonic-series-ii-harmonics-intervals-and-instruments.pdf
+    title: Download lesson PDF
+    static: true
 title: "Harmonic Series II: Harmonics, Intervals, and Instruments"
 description: "The interval between two notes is related to the ratio of the frequencies of the two pitches. A notated harmonic series can show the relationship between frequency and interval. The timbre of an instrument is determined by the relative strengths of the harmonics in each note."
 authors:

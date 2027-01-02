@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-46-transposition-changing-keys.pdf
+    title: Download lesson PDF
+    static: true
 title: "Transposition: Changing Keys"
 description: "Transposition, or changing the key of a piece of music, can be useful and is sometimes necessary to make music more singable or playable. Music is transposed by raising or lowering every note by the same interval."
 authors:

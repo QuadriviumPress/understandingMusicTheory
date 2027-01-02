@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-28-octaves-and-the-major-minor-tonal-system.pdf
+    title: Download lesson PDF
+    static: true
 title: "Octaves and the Major-Minor Tonal System"
 description: "Introduces the relationship between frequency, octaves, major, minor, and chromatic scales, and tonal music."
 authors:

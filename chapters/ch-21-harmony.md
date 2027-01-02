@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-21-harmony.pdf
+    title: Download lesson PDF
+    static: true
 title: "Harmony"
 description: "An introduction to one of the basic elements of music."
 authors:

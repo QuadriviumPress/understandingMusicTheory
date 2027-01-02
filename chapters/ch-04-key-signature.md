@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04-key-signature.pdf
+    title: Download lesson PDF
+    static: true
 title: "Key Signature"
 description: "The key signature at the beginning of a musical staff lists the sharps or flats in the key."
 authors:

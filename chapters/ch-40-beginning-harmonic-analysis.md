@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-40-beginning-harmonic-analysis.pdf
+    title: Download lesson PDF
+    static: true
 title: "Beginning Harmonic Analysis"
 description: "An introduction to chord relationships within a particular key."
 authors:

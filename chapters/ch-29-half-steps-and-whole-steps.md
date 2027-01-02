@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-29-half-steps-and-whole-steps.pdf
+    title: Download lesson PDF
+    static: true
 title: "Half Steps and Whole Steps"
 description: "The pitch of a note is how high or low it sounds. The distance between two pitches can be measured in half steps and whole steps."
 authors:

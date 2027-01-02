@@ -66,3 +66,19 @@ npm run notation:check
 Keep the final SVGs, coverage file and font together. Check the new glyphs
 in a browser before publishing. The intermediate full-font render is for
 building the subset only.
+
+## Individual lesson PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each lesson keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.

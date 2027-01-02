@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-45-modes-and-ragas.pdf
+    title: Download lesson PDF
+    static: true
 title: "Modes and Ragas"
 description: "Many musical traditions, in history as well as in the modern world, are based on modes or ragas rather than on major and minor scales."
 authors:

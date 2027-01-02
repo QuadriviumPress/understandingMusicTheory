@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-23-range.pdf
+    title: Download lesson PDF
+    static: true
 title: "Range"
 description: "Each type of voice and musical instrument has a characteristic pitch range."
 authors:

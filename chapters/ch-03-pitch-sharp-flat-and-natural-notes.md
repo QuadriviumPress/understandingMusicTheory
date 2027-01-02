@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-03-pitch-sharp-flat-and-natural-notes.pdf
+    title: Download lesson PDF
+    static: true
 title: "Pitch: Sharp, Flat, and Natural Notes"
 description: "In standard notation, a sharp symbol raises the pitch of the natural note by a half-step; a flat symbol lowers it by a half-step."
 authors:

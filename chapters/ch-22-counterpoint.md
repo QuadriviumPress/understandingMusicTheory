@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-22-counterpoint.pdf
+    title: Download lesson PDF
+    static: true
 title: "Counterpoint"
 description: "A basic introduction to the element of music called counterpoint, with some useful terms."
 authors:

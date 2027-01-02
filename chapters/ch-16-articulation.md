@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-16-articulation.pdf
+    title: Download lesson PDF
+    static: true
 title: "Articulation"
 description: "An introduction to the most common musical articulation markings."
 authors:

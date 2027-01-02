@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-41-cadence.pdf
+    title: Download lesson PDF
+    static: true
 title: "Cadence"
 description: "A cadence is a place in a piece of music that feels like a stopping or resting point. In tonal music, cadences are classified by their chord progressions."
 authors:

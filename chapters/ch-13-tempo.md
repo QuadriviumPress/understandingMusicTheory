@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-13-tempo.pdf
+    title: Download lesson PDF
+    static: true
 title: "Tempo"
 description: "An introduction to the basic element of music called tempo, with some useful terms."
 authors:

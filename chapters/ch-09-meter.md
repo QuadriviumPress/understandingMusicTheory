@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-09-meter.pdf
+    title: Download lesson PDF
+    static: true
 title: "Meter"
 description: "The meter of a piece of music is the repetitive arrangement of strong and weak pulses in the rhythm. Young children can be encouraged to recognize and classify meters even before they learn about time signatures and reading music."
 authors:

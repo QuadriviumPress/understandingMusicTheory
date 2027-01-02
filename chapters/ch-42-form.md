@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-42-form.pdf
+    title: Download lesson PDF
+    static: true
 title: "Form"
 description: "A basic introduction to recognizing form in music."
 authors:

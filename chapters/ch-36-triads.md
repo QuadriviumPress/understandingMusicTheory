@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-36-triads.pdf
+    title: Download lesson PDF
+    static: true
 title: "Triads"
 description: "Triads are basic three-note chords built of thirds. They can be in root position, first inversion, or second inversion."
 authors:

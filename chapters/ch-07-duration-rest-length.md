@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-07-duration-rest-length.pdf
+    title: Download lesson PDF
+    static: true
 title: "Duration: Rest Length"
 description: "In standard music notation, rests of different lengths have different shapes."
 authors:

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-39-beyond-triads-naming-other-chords.pdf
+    title: Download lesson PDF
+    static: true
 title: "Beyond Triads: Naming Other Chords"
 description: "The name of a chord is determined by the relationship to the tonic of every note in the chord."
 authors:

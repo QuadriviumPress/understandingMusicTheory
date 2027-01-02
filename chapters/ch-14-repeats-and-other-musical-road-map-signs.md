@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-14-repeats-and-other-musical-road-map-signs.pdf
+    title: Download lesson PDF
+    static: true
 title: "Repeats and Other Musical Road Map Signs"
 description: "Here are the symbols used in common music notation that tell you to do something other than go on to the next written measure."
 authors:

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-01-the-staff.pdf
+    title: Download lesson PDF
+    static: true
 title: "The Staff"
 description: "Western music is usually written on a staff."
 authors:

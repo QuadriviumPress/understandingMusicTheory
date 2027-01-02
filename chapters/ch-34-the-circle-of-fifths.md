@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-34-the-circle-of-fifths.pdf
+    title: Download lesson PDF
+    static: true
 title: "The Circle of Fifths"
 description: "Picturing a circle of fifths can help you identify key signatures, find related keys, and remember the order of sharps and flats in key signatures."
 authors:

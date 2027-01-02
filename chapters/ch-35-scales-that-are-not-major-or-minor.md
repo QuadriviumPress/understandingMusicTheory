@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-35-scales-that-are-not-major-or-minor.pdf
+    title: Download lesson PDF
+    static: true
 title: "Scales that are not Major or Minor"
 description: "There are many musical scales that cannot be classified as major or minor, including chromatic, whole-tone, pentatonic, blues, and various scales common to Non-Western music."
 authors:

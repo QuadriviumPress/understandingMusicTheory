@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-27-harmonic-series-i-timbre-and-octaves.pdf
+    title: Download lesson PDF
+    static: true
 title: "Harmonic Series I: Timbre and Octaves"
 description: "Musical basics, like octaves and the timbre of a note, come from the harmonic series."
 authors:

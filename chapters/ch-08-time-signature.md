@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-08-time-signature.pdf
+    title: Download lesson PDF
+    static: true
 title: "Time Signature"
 description: "The time signature on a musical staff tells you the meter of the music by defining both the number of beats in a measure and the type of note that fills one beat."
 authors:

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-18-timbre.pdf
+    title: Download lesson PDF
+    static: true
 title: "Timbre"
 description: "A short introduction to the basic element of music known as \"color\" or \"timbre\"."
 authors:

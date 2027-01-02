@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-20-texture.pdf
+    title: Download lesson PDF
+    static: true
 title: "Texture"
 description: "A short introduction to the basic element of music called texture."
 authors:

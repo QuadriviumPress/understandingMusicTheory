@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-17-rhythm.pdf
+    title: Download lesson PDF
+    static: true
 title: "Rhythm"
 description: "An introduction to the basic element of music called rhythm, with some definitions."
 authors:

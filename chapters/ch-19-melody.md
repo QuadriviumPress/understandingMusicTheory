@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-19-melody.pdf
+    title: Download lesson PDF
+    static: true
 title: "Melody"
 description: "An introduction to the basic element of music called melody, with some useful definitions."
 authors:

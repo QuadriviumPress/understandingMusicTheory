@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-37-naming-triads.pdf
+    title: Download lesson PDF
+    static: true
 title: "Naming Triads"
 description: "The name of a chord depends on the intervals between its notes when the chord is in root position."
 authors:

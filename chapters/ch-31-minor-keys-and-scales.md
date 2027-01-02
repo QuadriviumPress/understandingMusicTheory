@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-31-minor-keys-and-scales.pdf
+    title: Download lesson PDF
+    static: true
 title: "Minor Keys and Scales"
 description: "The interval pattern for minor scales is different from that of major scales. Every minor key shares a key signature with its relative major. There are three common types of minor scales: natural minor, melodic minor, and harmonic minor. Jazz also commonly uses a \"dorian minor\"."
 authors:

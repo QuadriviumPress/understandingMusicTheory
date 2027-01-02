@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-15-dynamics-and-accents.pdf
+    title: Download lesson PDF
+    static: true
 title: "Dynamics and Accents"
 description: "An overview of the musical terms related to the dynamics, or loudness, of music, including accents."
 authors:
