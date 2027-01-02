@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11887/index.cnxml"
 ---
 
-[Practice](#review-07-practice)
+[Practice](#review-07-practice) · [Before you move on](#check-07)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -48,3 +48,10 @@ The normal rule in common notation is that, for any line of music, the notes and
 ![A whole rest fills a complete measure in six-eight time; in two-four time, two quarter notes (G and C) are followed by a measure with a whole rest.](../images/notation/whole-rest-full-measure.svg)
 
 A whole rest may be used to indicate a completely silent measure, no matter what the actual length of the measure will be.
+
+(check-07)=
+## Before you move on
+
+How could you write a full beat of silence in two different ways?
+
+Next · [Time Signature](ch-08-time-signature.md)

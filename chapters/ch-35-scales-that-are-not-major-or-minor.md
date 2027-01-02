@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11636/index.cnxml"
 ---
 
-[Practice](#review-35-practice)
+[Practice](#review-35-practice) · [Before you move on](#check-35)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -155,3 +155,10 @@ Some scales are loosely based on the music of other cultures, and are used when 
 You may want to experiment with some of the many scales possible. Listen to one version each of: [\"diminished\" scale](../images/cnx/cbc1e22db9e80f0fae8731633f7995d47ce2474d.midi), [\"enigmatic\" scale](../images/cnx/0e9da78349e5cc716466642436fff15e0869e708.midi), [\"Romanian\" Scale](../images/cnx/752150898babbb3fbf230b222865ff60c8d7533c.midi), [\"Persian\" scale](../images/cnx/71f77c9244fe93a36530bcddea0cfd0f9e332e33.midi) and [\"Hungarian Major\" Scale](../images/cnx/230f369a5338a8fed980099fd5adcef5fe77401a.midi). For even more possibilities, try a web search for \"exotic scales\"; or try inventing your own scales and using them in compositions and improvisations.
 
 ![Music notation example](../images/cnx/58719aa93dd4e7023d27131cafd89ba42c439f94.png)
+
+(check-35)=
+## Before you move on
+
+Choose a scale and compare its step pattern with the major scale.
+
+Next · [Triads](ch-36-triads.md)

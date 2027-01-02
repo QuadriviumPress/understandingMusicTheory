@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10943/index.cnxml"
 ---
 
+[Before you move on](#check-03)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -51,3 +53,10 @@ Using double or triple sharps or flats may seem to be making things more difficu
 ![G-double-sharp equals A-natural, and C-double-flat equals B-flat, shown on staff and keyboard.](../images/notation/double-accidental-equivalence.svg)
 
 Double sharps raise the pitch by two half steps (one whole step). Double flats lower the pitch by two half steps (one whole step).
+
+(check-03)=
+## Before you move on
+
+How long does an accidental apply within a measure?
+
+Next · [Key Signature](ch-04-key-signature.md)

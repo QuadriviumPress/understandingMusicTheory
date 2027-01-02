@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10945/index.cnxml"
 ---
 
-[Practice](#review-06-practice)
+[Practice](#review-06-practice) · [Before you move on](#check-06)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -100,3 +100,10 @@ Whether a stem points up or down does not affect the note length at all. There a
 ![Examples of stem direction for single notes, beamed notes, chords, separate parts, and multiple rhythms.](../images/notation/stem-direction-and-voices.svg)
 
 Keep stems and beams in or near the staff, but also use stem direction to clarify rhythms and parts when necessary.
+
+(check-06)=
+## Before you move on
+
+How many sixteenth notes fit into a dotted half note?
+
+Next · [Duration: Rest Length](ch-07-duration-rest-length.md)

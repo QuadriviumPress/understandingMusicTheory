@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10668/index.cnxml"
 ---
 
-[Practice](#review-46-practice)
+[Practice](#review-46-practice) · [Before you move on](#check-46)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -307,3 +307,8 @@ Check your transposition by playing it to see if it sounds right. If you don\'t 
 > >
 > > ![Music notation example](../images/cnx/86b27abcdf3883416ce70b086fd8c1fca9b07ed3.png)
 > >
+
+(check-46)=
+## Before you move on
+
+What must stay the same when you transpose a melody to a new key?

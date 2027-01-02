@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10941/index.cnxml"
 ---
 
-[Practice](#review-02-practice)
+[Practice](#review-02-practice) · [Before you move on](#check-02)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -120,3 +120,10 @@ Middle C is above the bass clef and below the treble clef; so together these two
 > >
 > > ![Completed clef worksheet showing bass-clef symbols and pitch-name answers.](../images/notation/bass-clef-practice-answers.svg)
 > >
+
+(check-02)=
+## Before you move on
+
+What changes when the same written note is read in a different clef?
+
+Next · [Pitch: Sharp, Flat, and Natural Notes](ch-03-pitch-sharp-flat-and-natural-notes.md)

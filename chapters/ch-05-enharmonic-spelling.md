@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11641/index.cnxml"
 ---
 
-[Practice](#review-05-practice)
+[Practice](#review-05-practice) · [Before you move on](#check-05)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -18,6 +18,7 @@ Name a black piano key two ways. Which spelling preserves the letter sequence of
 
 *An explanation of notes, chords, keys, and scales that are written differently but sound the same.*
 
+(quick-review-2)=
 ## Enharmonic Notes
 
 In [common notation](ch-01-the-staff.md), any note can be [sharp, flat, or natural](ch-03-pitch-sharp-flat-and-natural-notes.md). A sharp symbol raises the [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md) (of a natural note) by one [half step](ch-29-half-steps-and-whole-steps.md); a flat symbol lowers it by one half step.
@@ -122,3 +123,10 @@ The key signatures for E flat and D sharp look very different, but would sound t
 ## Enharmonic Spellings and Equal Temperament
 
 All of the above discussion assumes that all notes are tuned in [equal temperament](ch-44-tuning-systems.md). Equal temperament has become the \"official\" tuning system for [Western music](ch-24-classifying-music.md). It is easy to use in pianos and other instruments that are difficult to retune (organ, harp, and xylophone, to name just a few), precisely because enharmonic notes sound exactly the same. But voices and instruments that can fine-tune quickly (for example violins, clarinets, and trombones) often move away from equal temperament. They sometimes drift, consciously or unconsciously, towards [just intonation](ch-44-tuning-systems.md), which is more closely based on the [harmonic series](ch-27-harmonic-series-i-timbre-and-octaves.md). When this happens, enharmonically spelled notes, scales, intervals, and chords, may not only be theoretically different. They may also actually be slightly different pitches. The differences between, say, a D sharp and an E flat, when this happens, are very small, but may be large enough to be noticeable. Many [Non-western music traditions](ch-24-classifying-music.md) also do not use equal temperament. **Sharps and flats used to notate music in these traditions should not be assumed to mean a change in pitch equal to an equal-temperament half-step**. For definitions and discussions of equal temperament, just intonation, and other tuning systems, please see [Tuning Systems](ch-44-tuning-systems.md).
+
+(check-05)=
+## Before you move on
+
+Give two names for one piano key and explain when each spelling makes sense.
+
+Next · [Duration: Note Lengths in Written Music](ch-06-duration-note-lengths-in-written-music.md)

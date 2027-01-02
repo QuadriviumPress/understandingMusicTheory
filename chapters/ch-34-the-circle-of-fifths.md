@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10865/index.cnxml"
 ---
 
-[Practice](#review-34-practice)
+[Practice](#review-34-practice) · [Before you move on](#check-34)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -125,3 +125,10 @@ Each sharp and flat that is added to a key signature is also a perfect fifth awa
 > >
 > > ![Music notation example](../images/cnx/5fd44c0b8192a7023538adb053baca274ad8ab50.png)
 > >
+
+(check-34)=
+## Before you move on
+
+What happens to the key signature as you move one step clockwise around the circle?
+
+Next · [Scales that are not Major or Minor](ch-35-scales-that-are-not-major-or-minor.md)

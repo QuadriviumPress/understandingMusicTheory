@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m13246/index.cnxml"
 ---
 
+[Music is Organized Sound Waves](#topic-25-1) · [Wave Amplitude and Loudness](#topic-25-3) · [Wavelength, Frequency, and Pitch](#topic-25-4) · [Before you move on](#check-25)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -16,6 +18,7 @@ Trace a sound from its vibrating source through the surrounding medium to a list
 
 *For adults, a short review of the physics underlying music theory.*
 
+(topic-25-1)=
 ## Music is Organized Sound Waves
 
 *Music* is sound that\'s organized by people on purpose, to dance to, to tell a story, to make other people feel a certain way, or just to sound pretty or be entertaining. Music is organized on many different levels. Sounds can be arranged into [melodies](ch-19-melody.md), [harmonies](ch-21-harmony.md), [rhythms](ch-17-rhythm.md), [textures](ch-20-texture.md) and [phrases](ch-19-melody.md). [Beats](ch-08-time-signature.md), [measures](ch-01-the-staff.md), [cadences](ch-41-cadence.md), and [form](ch-42-form.md) all help to keep the music organized and understandable. But the most basic way that music is organized is by arranging the actual sound waves themselves so that the sounds are interesting and pleasant and go well together.
@@ -48,6 +51,7 @@ Longitudinal waves may also be a little difficult to imagine, because there aren
 
 The result of these \"forward and backward\" waves is that the \"high point\" of a sound wave is where the air molecules are bunched together, and the \"low point\" is where there are fewer air molecules. In a pitched sound, these areas of bunched molecules are very evenly spaced. In fact, they are so even, that there are some very useful things we can measure and say about them. **In order to clearly show you what they are, most of the diagrams in this course will show sound waves as if they are transverse waves**.
 
+(topic-25-3)=
 ## Wave Amplitude and Loudness
 
 Both transverse and longitudinal waves cause a *displacement* of something: air molecules, for example, or the surface of the ocean. The amount of displacement at any particular spot changes as the wave passes. If there is no wave, or if the spot is in the same state it would be in if there was no wave, there is no displacement. Displacement is biggest (furthest from \"normal\") at the highest and lowest points of the wave. In a sound wave, then, there is no displacement wherever the air molecules are at a normal density. The most displacement occurs wherever the molecules are the most crowded or least crowded.
@@ -62,6 +66,7 @@ Musicians call the loudness of a note its *dynamic level*. *Forte* (pronounced \
 
 The size of a wave (how much it is "piled up" at the high points) is its <em>amplitude</em>. For sound waves, the bigger the amplitude, the louder the sound.
 
+(topic-25-4)=
 ## Wavelength, Frequency, and Pitch
 
 The aspect of evenly-spaced sound waves that really affects music theory is the spacing between the waves, the distance between, for example, one high point and the next high point. This is the *wavelength*, and it affects the [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md) of the sound; the closer together the waves are, the higher the tone sounds.
@@ -75,3 +80,10 @@ Since the sounds are traveling at about the same speed, the one with the shorter
 The word that musicians use for frequency is *pitch*. The shorter the wavelength, the higher the frequency, and the higher the pitch, of the sound. In other words, short waves sound high; long waves sound low. Instead of measuring frequencies, musicians [name the pitches](ch-02-clef.md) that they use most often. They might call a note \"middle C\" or \"second line G\" or \"the F sharp in the bass clef\". (See [Octaves and Diatonic Music](ch-28-octaves-and-the-major-minor-tonal-system.md) and [Tuning Systems](ch-44-tuning-systems.md) for more on naming specific frequencies.) These notes have frequencies (Have you heard of the \"A 440\" that is used as a tuning note?), but the actual frequency of a middle C can vary a little from one orchestra, piano, or performance, to another, so musicians usually find it more useful to talk about note names.
 
 Most musicians cannot name the frequencies of any notes other than the tuning A (440 hertz). The human ear can easily distinguish two pitches that are only one hertz apart when it hears them both, but it is the very rare musician who can hear specifically that a note is 442 hertz rather than 440. So why should we bother talking about frequency, when musicians usually don\'t? As we will see, the physics of sound waves - and especially frequency - affects the most basic aspects of music, including [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md), [tuning](ch-44-tuning-systems.md), [consonance and dissonance](ch-38-consonance-and-dissonance.md), [harmony](ch-21-harmony.md), and [timbre](ch-18-timbre.md).
+
+(check-25)=
+## Before you move on
+
+How does changing frequency differ from changing amplitude to a listener?
+
+Next · [Standing Waves and Musical Instruments](ch-26-standing-waves-and-musical-instruments.md)

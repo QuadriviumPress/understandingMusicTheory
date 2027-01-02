@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11648/index.cnxml"
 ---
 
-[Practice](#review-13-practice)
+[Practice](#review-13-practice) · [Before you move on](#check-13)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -89,3 +89,10 @@ If the tempo of a piece of music suddenly changes into a completely different te
 - **rubato** - don\'t be too strict with the rhythm; while keeping the basic tempo, allow the music to gently speed up and relax in ways that emphasize the phrasing
 - **poco a poco** - little by little; gradually
 - **Tempo I** - (\"tempo one\" or \"tempo primo\") back to the original tempo (this instruction usually appears above the staff)
+
+(check-13)=
+## Before you move on
+
+What changes when the tempo doubles but the written rhythm stays the same?
+
+Next · [Repeats and Other Musical Road Map Signs](ch-14-repeats-and-other-musical-road-map-signs.md)

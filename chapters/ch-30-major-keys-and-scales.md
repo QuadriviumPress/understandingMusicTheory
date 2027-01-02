@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10851/index.cnxml"
 ---
 
-[Practice](#review-30-practice)
+[Practice](#review-30-practice) · [Before you move on](#check-30)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -115,3 +115,10 @@ In D Major
 The same tune looks very different when written in two different major keys.
 
 Listen to this tune [in G major](../images/cnx/510b6d4f4fd6e24e54380ef67ada421d26ec5b65.midi) and [in D major](../images/cnx/e8654ffea4a7a2cb528ace078e9496c3bec09d7c.midi). The music may look quite different, but the only difference when you listen is that one sounds higher than the other. So why bother with different keys at all? Before [equal temperament](ch-44-tuning-systems.md) became the standard tuning system, major keys sounded more different from each other than they do now. Even now, there are subtle differences between the sound of a piece in one key or another, mostly because of differences in the [timbre](ch-18-timbre.md) of various notes on the instruments or voices involved. But today the most common reason to choose a particular key is simply that the music is easiest to sing or play in that key. (Please see [Transposition](ch-46-transposition-changing-keys.md) for more about choosing keys.)
+
+(check-30)=
+## Before you move on
+
+How do you check the step pattern of a major scale?
+
+Next · [Minor Keys and Scales](ch-31-minor-keys-and-scales.md)

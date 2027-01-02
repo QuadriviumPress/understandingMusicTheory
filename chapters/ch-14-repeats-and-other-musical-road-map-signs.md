@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12805/index.cnxml"
 ---
 
+[Before you move on](#check-14)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -47,3 +49,10 @@ Again, instructions can easily get quite complicated, and these large-section ma
 ![Short score examples tracing da capo al fine and dal segno al coda routes with fine, segno, and coda markings.](../images/notation/da-capo-and-dal-segno-roadmaps.svg)
 
 Here are some (shortened) examples of how these types of repeat instructions may be arranged. These types of signs usually mark longer repeated sections. In many styles of music, a short repeated section (usually marked with repeat dots) is often <strong>not</strong> repeated after a da capo or dal segno.
+
+(check-14)=
+## Before you move on
+
+Trace the order of performance through two different endings.
+
+Next · [Dynamics and Accents](ch-15-dynamics-and-accents.md)

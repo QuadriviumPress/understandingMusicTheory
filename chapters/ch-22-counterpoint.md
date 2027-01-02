@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11634/index.cnxml"
 ---
 
+[Some Useful Terms](#topic-22-1) · [Before you move on](#check-22)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -30,9 +32,17 @@ Now for some familiar examples of counterpoint. One of the simplest and most fam
 
 Although there is plenty of music that has no counterpoint, independent parts are one of the most basic ways to make music sound rich and interesting. Even if a piece of music cannot really be called \"counterpoint\" or \"polyphony\", because it clearly has one melody, the [accompaniment](ch-21-harmony.md) lines may still be quite contrapuntal. Even music that most people would describe as [homophonic](ch-20-texture.md) or [chordal](ch-21-harmony.md), because all the lines have exactly the same rhythm, is often written following the voice-leading rules of counterpoint. This gives the music a much richer, more interesting [texture](ch-20-texture.md). Next time you are listening to your favorite song or your favorite piece of music, don\'t hum along with the melody. Instead, listen to the bass line. Listen to the [harmonies](ch-21-harmony.md), the [inner voices](ch-21-harmony.md) and the instrumental accompaniment parts. Chances are that you will hear some interesting lines, even little pieces of melody, that are completely different from the part you normally hear.
 
+(topic-22-1)=
 ## Some Useful Terms
 
 - **Canon** - In a canon, different voices (or instruments) sing (or play) the same melody, with no changes, but at different times. The melody is usually sung at the same pitch or an [octave](ch-28-octaves-and-the-major-minor-tonal-system.md) higher or lower, but there are also canons in which the second part sings or plays the melody a [perfect fourth or fifth](ch-32-interval.md) higher or lower than the first part.
 - **Round** - In a canon, obviously every section of the canon must \"fit\" with the section that comes after it. (In other words, they must sound good when sung or played at the same time). A round is a special type of canon in which the last section also fits with the first section, so that the canon can be repeated over and over without stopping. Rounds are usually pretty short and always start at the same note, or the octave.
 - **Fugue** - A fugue usually has at least three independent parts, or *voices*. The different voices enter at different times on the same melodic theme (called the *subject*), so that the beginning may sound like a canon. But then the different voices develop the theme in different directions. A second melodic theme (called the *countersubject*) is usually introduced, and the middle of the fugue gets quite intricate, with the subject and countersubject popping in and out of various voices, sometimes in surprising ways (upside-down, for example).
 - **Countermelody or descant** - Sometimes a piece of music that is basically melody-with-accompaniment (homophonic) will include a single part that is truly independent of the melody. For example, a choral piece might be chordal for a few verses and then, to keep the music interesting and fresh, add an independent part for a flute or for the highest sopranos on the third verse. This is a countermelody, sometimes called a descant part. Gospel and pop singers often add countermelodies, sometimes improvised, and classical music also contains many, many examples of countermelodies.
+
+(check-22)=
+## Before you move on
+
+How can two lines sound independent and still work together?
+
+Next · [Range](ch-23-range.md)

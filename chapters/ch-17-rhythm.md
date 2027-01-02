@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11646/index.cnxml"
 ---
 
+[Before you move on](#check-17)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -25,3 +27,10 @@ Music cannot happen without time. The placement of the sounds in time is the rhy
 - *Measure or bar* - Beats are grouped into measures or bars. The first beat is usually the strongest, and in most music, most of the bars have the same number of beats. This sets up an underlying pattern in the pulse of the music: for example, strong-weak-strong-weak-strong-weak, or strong-weak-weak-strong-weak-weak. (See [Meter](ch-09-meter.md).)
 - *Rhythm Section* - The rhythm section of a band is the group of instruments that usually provide the background rhythm and chords. The rhythm section almost always includes a percussionist (usually on a drum set) and a bass player (usually playing a plucked string bass of some kind). It may also include a piano and/or other keyboard players, more percussionists, and one or more guitar players or other strummed or plucked strings. Vocalists, wind instruments, and bowed strings are usually not part of the rhythm section.
 - *Syncopation* - Syncopation occurs when a strong note happens either on a weak beat or off the beat. See [Syncopation](ch-12-syncopation.md).
+
+(check-17)=
+## Before you move on
+
+Tap the pulse while speaking a rhythm. Which part stays regular?
+
+Next · [Timbre](ch-18-timbre.md)

@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11995/index.cnxml"
 ---
 
-[Practice](#review-39-practice)
+[Practice](#review-39-practice) · [Before you move on](#check-39)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -191,3 +191,10 @@ There is some variation in the chord symbols for altered chords. Plus/minus or s
 > >
 > > ![Music notation example](../images/cnx/16b01d3271b27e709b1fbdc483fdd09e7770e0b9.png)
 > >
+
+(check-39)=
+## Before you move on
+
+Which information does a seventh-chord symbol add to the name of a triad?
+
+Next · [Beginning Harmonic Analysis](ch-40-beginning-harmonic-analysis.md)

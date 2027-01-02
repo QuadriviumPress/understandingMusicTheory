@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10881/index.cnxml"
 ---
 
-[Practice](#review-04-practice)
+[Practice](#review-04-practice) · [Before you move on](#check-04)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -65,3 +65,10 @@ If the music is in a minor key, it will be in the [relative minor](ch-31-minor-k
 > >
 > > ![Treble-clef key signatures for E-flat major, E major, D-flat major, B major, and C-sharp major.](../images/notation/five-key-signatures.svg)
 > >
+
+(check-04)=
+## Before you move on
+
+Which notes does the key signature change before any accidentals appear?
+
+Next · [Enharmonic Spelling](ch-05-enharmonic-spelling.md)

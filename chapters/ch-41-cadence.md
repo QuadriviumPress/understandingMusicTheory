@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12402/index.cnxml"
 ---
 
-[Practice](#review-41-practice)
+[Practice](#review-41-practice) · [Before you move on](#check-41)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -74,3 +74,10 @@ Deceptive Cadence in C major
 > > ![Music notation example](../images/cnx/0c0f2770038f60cadb688d1776c0bb6ed2dabc0c.png)
 > >
 > > Notice that the half cadence looks like (and in fact is) a [modulation](ch-40-beginning-harmonic-analysis.md) to the dominant. In this very common progression, the dominant seventh of the dominant (which requires an accidental) makes the dominant feel like a very strong resting point, and the piece will continue on in the dominant key for a while, before returning to the tonic key. Also notice the accidental required in the minor key to make the (major) dominant chord.
+
+(check-41)=
+## Before you move on
+
+What makes one phrase ending sound more final than another?
+
+Next · [Form](ch-42-form.md)

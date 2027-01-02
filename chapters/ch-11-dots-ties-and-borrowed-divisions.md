@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11888/index.cnxml"
 ---
 
-[Practice](#review-11-practice)
+[Practice](#review-11-practice) · [Before you move on](#check-11)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -82,3 +82,10 @@ Notes in jazzy-sounding music that has a \"swing\" beat are often assumed to be 
 ![Swing notation showing pairs of written eighth notes or dotted-eighth–sixteenth rhythms interpreted as triplet quarter–eighth patterns.](../images/notation/swing-rhythm-interpretation.svg)
 
 Jazz or blues with a <em>"swing" rhythm</em> often assumes that all divisions are triplets. The swung triplets may be written as triplets, or they may simply be written as "straight" eighth notes or dotted eighth-sixteenths. If rhythms are not written as triplets, the tempo marking usually includes an indication to "swing", or it may simply be implied by the style and genre of the music.
+
+(check-11)=
+## Before you move on
+
+When would you need a tie instead of a dot to show duration?
+
+Next · [Syncopation](ch-12-syncopation.md)

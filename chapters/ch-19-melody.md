@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11647/index.cnxml"
 ---
 
+[The Shape or Contour of a Melody](#topic-19-1) · [Motif](#topic-19-4) · [Themes](#topic-19-6) · [Before you move on](#check-19)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -20,6 +22,7 @@ Sketch a melodic contour using only upward, downward and repeated motion. What i
 
 Melody is one of the most basic elements of music. A note is a sound with a particular [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md) and [duration](ch-06-duration-note-lengths-in-written-music.md). String a series of notes together, one after the other, and you have a *melody*. But the melody of a piece of music isn\'t just any string of notes. It\'s the notes that catch your ear as you listen; the line that sounds most important is the melody. There are some common terms used in discussions of melody that you may find it useful to know. First of all, the *melodic line* of a piece of music is the string of notes that make up the melody. Extra notes, such as trills and slides, that are not part of the main melodic line but are added to the melody either by the composer or the performer to make the melody more complex and interesting are called *ornaments* or *embellishments*. Below are some more concepts that are associated with melody.
 
+(topic-19-1)=
 ## The Shape or Contour of a Melody
 
 A melody that stays on the same [pitch](ch-03-pitch-sharp-flat-and-natural-notes.md) gets boring pretty quickly. As the melody progresses, the pitches may go up or down slowly or quickly. One can picture a line that goes up steeply when the melody suddenly jumps to a much higher note, or that goes down slowly when the melody gently falls. Such a line gives the *contour* or *shape* of the melodic line. You can often get a good idea of the shape of this line by looking at the melody as it is written on the staff, but you can also hear it as you listen to the music.
@@ -60,6 +63,7 @@ The rhythm of the first two phrases of "Auld Lang Syne" is the same, but both th
 
 Of course, melodies don\'t always divide into clear, separated phrases. Often the phrases in a melody will run into each other, cut each other short, or overlap. This is one of the things that keeps a melody interesting.
 
+(topic-19-4)=
 ## Motif
 
 Another term that usually refers to a piece of melody (although it can also refer to a [rhythm](ch-17-rhythm.md) or a [chord progression](ch-21-harmony.md)) is \"motif\". A *motif* is a short musical idea - shorter than a phrase - that occurs often in a piece of music. A short melodic idea may also be called a *motiv*, a *motive*, a *cell*, or a *figure*. These small pieces of melody will appear again and again in a piece of music, sometimes exactly the same and sometimes changed. When a motif returns, it can be slower or faster, or in a different key. It may return \"upside down\" (with the notes going up instead of down, for example), or with the pitches or rhythms altered.
@@ -78,6 +82,7 @@ A melodic phrase based on the <a href="../images/cnx/0e9c4692a852de9fbece7964754
 
 [Counterpoint](ch-22-counterpoint.md) has more than one melody at the same time. This tends to change the rules for using and developing melodies, so the terms used to talk about contrapuntal melodies are different, too. For example, the melodic idea that is most important in a [fugue](ch-22-counterpoint.md) is called its *subject*. Like a motif, a subject has often changed when it reappears, sounding higher or lower, for example, or faster or slower. For more on the subject (pun intended), please see [Counterpoint](ch-22-counterpoint.md).
 
+(topic-19-6)=
 ## Themes
 
 A longer section of melody that keeps reappearing in the music - for example, in a \"theme and variations\" - is often called a *theme*. Themes generally are at least one phrase long and often have several phrases. Many longer works of music, such as symphony movements, have more than one melodic theme.
@@ -91,3 +96,10 @@ The musical scores for movies and television can also contain melodic *themes*, 
 ## Suggestions for Presenting these Concepts to Children
 
 Melody is a particularly easy concept to convey to children, since attention to a piece of music is naturally drawn to the melody. If you would like to introduce some of these concepts and terms to children, please see [A Melody Activity](https://cnx.org/content/m11833), [The Shape of a Melody](https://cnx.org/content/m11832), [Melodic Phrases](https://cnx.org/content/m11879), and [Theme and Motif in Music](https://cnx.org/content/m11880).
+
+(check-19)=
+## Before you move on
+
+Trace the contour of a melody without naming any pitches.
+
+Next · [Texture](ch-20-texture.md)

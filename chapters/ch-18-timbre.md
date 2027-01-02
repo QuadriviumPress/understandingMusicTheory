@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11059/index.cnxml"
 ---
 
+[Before you move on](#check-18)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -44,3 +46,10 @@ Many words are used to describe timbre. Some are somewhat interchangeable, and s
 - Having much, little, or no vibrato (a controlled wavering in the sound); or narrow or wide, or slow or fast, vibrato
 
 For more information on what causes timbre, please see [Harmonic Series I](ch-27-harmonic-series-i-timbre-and-octaves.md), [Standing Waves and Musical Instruments](ch-26-standing-waves-and-musical-instruments.md), and [Standing Waves and Wind Instruments](https://cnx.org/content/m12589).) For activities that introduce children to the concept of timbre, please see [Timbre Activities](https://cnx.org/content/m14259)
+
+(check-18)=
+## Before you move on
+
+How can you identify an instrument when pitch and loudness stay the same?
+
+Next · [Melody](ch-19-melody.md)

@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11953/index.cnxml"
 ---
 
+[Before you move on](#check-38)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -47,3 +49,10 @@ In most music a dissonance will resolve; it will be followed by a consonant chor
 Why are some note combinations consonant and some dissonant? Preferences for certain sounds is partly cultural; that\'s one of the reasons why the traditional musics of various cultures can sound so different from each other. Even within the tradition of [Western music](ch-24-classifying-music.md), opinions about what is unpleasantly dissonant have changed a great deal over the centuries. But consonance and dissonance do also have a strong physical basis in nature.
 
 In simplest terms, the sound waves of consonant notes \"fit\" together much better than the sound waves of dissonant notes. For example, if two notes are an octave apart, there will be exactly two waves of one note for every one wave of the other note. If there are two and a tenth waves or eleven twelfths of a wave of one note for every wave of another note, they don\'t fit together as well. For much more about the physical basis of consonance and dissonance, see [Acoustics for Music Theory](ch-25-acoustics-for-music-theory.md), [Harmonic Series](https://cnx.org/content/m11118), and [Tuning Systems](ch-44-tuning-systems.md).
+
+(check-38)=
+## Before you move on
+
+How does the surrounding harmony affect the tension you hear in an interval?
+
+Next · [Beyond Triads: Naming Other Chords](ch-39-beyond-triads-naming-other-chords.md)

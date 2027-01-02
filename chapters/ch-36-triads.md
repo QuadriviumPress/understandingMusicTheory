@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10877/index.cnxml"
 ---
 
-[Practice](#review-36-practice)
+[Practice](#review-36-practice) · [Before you move on](#check-36)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -82,3 +82,10 @@ It does not matter how far the higher notes are from the lowest note, or how man
 > >
 > > ![Music notation example](../images/cnx/fdc40a89093d09acc053cff5d43c1bf0be99b2dd.png)
 > >
+
+(check-36)=
+## Before you move on
+
+How can you rearrange a triad to see its stacked thirds?
+
+Next · [Naming Triads](ch-37-naming-triads.md)

@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11643/index.cnxml"
 ---
 
-[Practice](#review-40-practice) · [Further study](#review-40-further)
+[Practice](#review-40-practice) · [Further study](#review-40-further) · [Before you move on](#check-40)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -175,3 +175,10 @@ A new [key signature](ch-04-key-signature.md) may help you to identify the modul
 Although the concept of harmonic analysis is pretty basic, actually analyzing complex pieces can be a major challenge. This is one of the main fields of study for those who are interested in studying music theory at a more advanced level. One next step for those interested in the subject is to become familiar with all the ways notes may be added to basic triads. (Please see [Beyond Triads](ch-39-beyond-triads-naming-other-chords.md) for an introduction to that subject.) At that point, you may want to spend some time practicing analyzing some simple, familiar pieces. Depending on your interests, you may also want to spend time creating pleasing chord progressions by choosing chords from the correct key that will complement a melody that you know. As of this writing, the site [Music Theory for Songwriters](http://www.chordmaps.com) featured \"chord maps\" that help the student predict likely chord progressions.
 
 For more advanced practice, look for music theory books that focus entirely on harmony or that spend plenty of time analyzing harmonies in real music. (Some music history textbooks are in this category.) You will progress more quickly if you can find books that focus on the music genre that you are most interested in (there are books specifically about jazz harmony, for example).
+
+(check-40)=
+## Before you move on
+
+How would you check a proposed key against the chords at the end of a phrase?
+
+Next · [Cadence](ch-41-cadence.md)

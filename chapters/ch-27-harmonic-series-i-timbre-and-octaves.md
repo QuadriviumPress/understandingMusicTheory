@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m13682/index.cnxml"
 ---
 
-[Practice](#review-27-practice)
+[Practice](#review-27-practice) · [Before you move on](#check-27)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -94,3 +94,10 @@ For example, a note that is twice the frequency of another note is one [octave](
 > > 4.  The eighth, sixteenth, and thirty-second harmonics will also be A\'s.
 
 A mathematical way to say this is \"if two notes are an octave apart, the [ratio](https://cnx.org/content/m11808) of their frequencies is two to one (2:1)\". Although the notes themselves can be any frequency, the 2:1 ratio is the same for all octaves. Other frequency ratios between two notes also lead to particular pitch relationships between the notes, so we will return to the harmonic series later, after learning to name those pitch relationships, or [intervals](ch-32-interval.md).
+
+(check-27)=
+## Before you move on
+
+How do the first three harmonic frequencies compare with the fundamental?
+
+Next · [Octaves and the Major-Minor Tonal System](ch-28-octaves-and-the-major-minor-tonal-system.md)

@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11645/index.cnxml"
 ---
 
+[Terms that Describe Texture](#topic-20-1) · [Suggested Listening](#topic-20-2) · [Before you move on](#check-20)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -20,6 +22,7 @@ Count independent melodic lines rather than performers. How would a group singin
 
 Texture is one of the basic elements of music. When you describe the *texture* of a piece of music, you are describing how much is going on in the music at any given moment. For example, the texture of the music might be thick or thin, or it may have many or few layers. It might be made up of rhythm only, or of a melody line with chordal accompaniment, or many interweaving melodies. Below you will find some of the formal terms musicians use to describe texture. Suggestions for activities to introduce the concept of texture to young students can be found in [Musical Textures Activities](https://cnx.org/content/m14260).
 
+(topic-20-1)=
 ## Terms that Describe Texture
 
 There are many informal terms that can describe the texture of a piece of music (thick, thin, bass-heavy, rhythmically complex, and so on), but the formal terms that are used to describe texture all describe the relationships of [melodies](ch-19-melody.md) and [harmonies](ch-21-harmony.md). Here are definitions and examples of the four main types of texture. For specific pieces of music that are good examples of each type of texture, please see below.
@@ -58,6 +61,7 @@ A *heterophonic* texture is rare in [Western](ch-24-classifying-music.md) music.
 - Heterophony can be heard in the Bluegrass, \"mountain music\", Cajun, and Zydeco traditions. Listen for the tune to be played by two instruments (say fiddle and banjo) at the same time, with each adding the [embellishments, ornaments](ch-19-melody.md), and flourishes that are characteristic of the instrument.
 - Some Middle Eastern, South Asian, central Eurasian, and Native American music traditions include heterophony. Listen for traditional music (most modern-composed music, even from these cultures, has little or no heterophony) in which singers and/or instrumentalists perform the same melody at the same time, but give it different embellishments or ornaments.
 
+(topic-20-2)=
 ## Suggested Listening
 
 - Any singer performing alone
@@ -86,3 +90,10 @@ A *heterophonic* texture is rare in [Western](ch-24-classifying-music.md) music.
 - There is some heterophony (with some instruments playing more ornaments than others) in \"Donulmez Aksamin\" and in \"Urfaliyim Ezelden\" on the [Turkish Music](http://www.focusmm.com/turkey/tr_musmn.htm) page. You can also try simply searching for \"heterophony\" at YouTube or other sites with large collections of recordings.
 - Here is an example featuring children [simultaneously singing three different children\'s songs](http://www.youtube.com/watch?v=LLqEvEgKOcc&feature=share&list=PL4IEbDc0POyPTT6NeRiuG2Ktw_5TGelj5) that are set to the same tune: \"Baa, Baa black sheep,\" \"Twinkle, twinkle, little star,\" and \"The Alphabet Song.\" The result is heterophonic.
 - The performance of \"Lonesome Valley\" by the Fairfield Four on the \"O Brother, Where Art Thou\" soundtrack is quite heterophonic.
+
+(check-20)=
+## Before you move on
+
+How many independent lines can you follow in a passage you know?
+
+Next · [Harmony](ch-21-harmony.md)

@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12381/index.cnxml"
 ---
 
+[Vocal Ranges](#topic-23-1) · [Instrumental Ranges](#topic-23-2) · [Before you move on](#check-23)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -26,6 +28,7 @@ A *register* is a distinctive part of a vocal or instrumental range. For example
 
 ![Two whole notes from low C to high G connected by a red line to illustrate musical range.](../images/notation/vocal-range-example.svg)
 
+(topic-23-1)=
 ## Vocal Ranges
 
 A typical choral arrangement divides women into higher and lower voices and men into higher or lower voices. Most voices can be assigned one of these four ranges, and this gives the composer four vocal lines to work with, which is usually enough. The four main vocal ranges are:
@@ -47,6 +50,7 @@ Arrangements for these four voices are labeled SATB (for Soprano Alto Tenor Bass
 
 Voices are as individual as faces; some altos will have a narrower or wider range, or the sweetest and most powerful part of their range in a different place than other altos. These are approximate, average ranges for each voice category.
 
+(topic-23-2)=
 ## Instrumental Ranges
 
 The same terms used to identify vocal ranges are also often used to identify particular instruments. For example a bass [trombone](https://cnx.org/content/m12602) has a lower range than a tenor trombone, and an alto [saxophone](https://cnx.org/content/m12611) sounds higher than a tenor saxophone. Some other terms that are used to describe instrument ranges are:
@@ -66,3 +70,10 @@ So it is sometimes useful to distinguish between a *possible range*, which inclu
 > Outside of the instrument's practical range, it may be a strain for even a very good player to play long or tricky passages. So if you are composing or arranging, it's a very good idea to be able to distinguish between these two ranges for the voices or instruments you include.
 
 Some sources even list the *power range* of an instrument or voice. This is the part of the range where the instrument or voice is particularly strong. It may be in the middle of the range, or at the top or bottom, but writing in the power range should guarantee that the part is easy to play (or sing), sounds clear and strong, and can be easily heard, even when many other instruments are playing.
+
+(check-23)=
+## Before you move on
+
+How would you check whether a melody fits a singer’s range?
+
+Next · [Classifying Music](ch-24-classifying-music.md)

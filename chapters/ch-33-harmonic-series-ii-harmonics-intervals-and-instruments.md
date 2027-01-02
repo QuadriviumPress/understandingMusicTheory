@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m13686/index.cnxml"
 ---
 
-[Practice](#review-33-practice)
+[Practice](#review-33-practice) · [Before you move on](#check-33)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -101,3 +101,10 @@ To \"play a harmonic\", the string is touched very, very lightly instead. The le
 ![Standing-wave diagrams compare an open string with a string lightly touched at a node.](../images/notation/string-harmonics-nodes.svg)
 
 The thinner, quieter sound of \"playing harmonics\" is caused by the fact that much of the harmonic series is missing from the sound, which will of course affect the [timbre](ch-18-timbre.md). Lightly touching the string in most places will result in no sound at all. This technique only works well at places on the string where a main harmonic (one of the longer, louder lower-numbered harmonics) has a node. Some string players can get more harmonics by both holding the string down in one spot and touching it lightly in another spot, but this is an advanced technique.
+
+(check-33)=
+## Before you move on
+
+Which low harmonics help explain the sound of a major triad?
+
+Next · [The Circle of Fifths](ch-34-the-circle-of-fifths.md)

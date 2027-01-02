@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12717/index.cnxml"
 ---
 
+[Pickup Measures](#topic-10-1) · [Pickup Notes](#topic-10-2) · [Before you move on](#check-10)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -16,6 +18,7 @@ Count the missing beats in a pickup measure. Compare them with the duration of t
 
 *A shortened first measure of a piece of music is called a pickup measure. Notes that begin a phrase shortly before a strong downbeat are also called pickup notes.*
 
+(topic-10-1)=
 ## Pickup Measures
 
 Normally, all the [measures](ch-01-the-staff.md) of a piece of music must have exactly the number of [beats](ch-08-time-signature.md) indicated in the [time signature](ch-08-time-signature.md). The beats may be filled with any combination of notes or rests (with [duration](ch-06-duration-note-lengths-in-written-music.md) values also dictated by the time signature), but they must combine to make exactly the right number of beats. If a measure or group of measures has more or fewer beats, the time signature must change.
@@ -32,6 +35,7 @@ If there is a pickup measure, the final measure of the piece should be shortened
 
 If a piece begins with a pickup measure, the final measure of the piece is shortened by the length of the pickup measure.
 
+(topic-10-2)=
 ## Pickup Notes
 
 Any [phrase](ch-19-melody.md) of music (not just the first one) may begin someplace other than on a strong downbeat. All the notes before the first strong downbeat of any phrase are the *pickup notes* to that phrase.
@@ -45,3 +49,10 @@ A piece that is using pickup measures or pickup notes may also sometimes place a
 ![A melody whose measure is interrupted by a repeat barline so the following pickup notes belong to the repeated section.](../images/notation/pickup-notes-across-repeat-barline.svg)
 
 At the ends of sections of the music, a measure may be interrupted by a double bar that places the pickup notes in the correct section and assures that repeats have the correct number of beats. When this happens, the bar line will still appear at the end of the completed measure. This notation can be confusing, though, and in some music the pickups and repeats are written in a way that avoids these broken-up measures.
+
+(check-10)=
+## Before you move on
+
+How would you count the first full measure after a pickup?
+
+Next · [Dots, Ties, and Borrowed Divisions](ch-11-dots-ties-and-borrowed-divisions.md)

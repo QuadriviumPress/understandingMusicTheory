@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11421/index.cnxml"
 ---
 
-[Further study](#review-24-further)
+[Further study](#review-24-further) · [Before you move on](#check-24)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -112,3 +112,10 @@ It can be difficult to follow a discussion of music without hearing some example
 - For music that has been combining elements of both for long enough to have developed its own traditions, listen to any jazz, blues, gospel, Latin dance, or reggae. There are many books on these musics, particularly on jazz and reggae. For a comprehensive audiovisual overview of jazz, try Ken Burns\' PBS documentary.
 - Almost all popular music is heavily influenced by both African and European traditions. Turn on the radio.
 - To hear what is going on in modern Non-Western cultures as their musicians are influenced by American and European pop, listen to \"World\" music. The Rough Guide series is a good place to start learning about this subject.
+
+(check-24)=
+## Before you move on
+
+Which two features would you use to explain how you classified a piece?
+
+Next · [Acoustics for Music Theory](ch-25-acoustics-for-music-theory.md)

@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12413/index.cnxml"
 ---
 
-[Practice](#review-26-practice)
+[Practice](#review-26-practice) · [Before you move on](#check-26)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -128,3 +128,10 @@ So far we have looked at two of the four main groups of musical instruments: cho
 > > - All xylophone-type instruments, such as marimba, vibraphone, and glockenspiel
 > > - Handbells and other tuned bells
 > > - Steel pan drums
+
+(check-26)=
+## Before you move on
+
+Sketch a standing wave and mark the points that never move.
+
+Next · [Harmonic Series I: Timbre and Octaves](ch-27-harmonic-series-i-timbre-and-octaves.md)

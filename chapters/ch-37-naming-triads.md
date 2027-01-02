@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10890/index.cnxml"
 ---
 
-[Practice](#review-37-practice)
+[Practice](#review-37-practice) · [Before you move on](#check-37)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -133,3 +133,10 @@ You can put the chord in a different [position](ch-36-triads.md) or add more of 
 > >
 > > ![Music notation example](../images/cnx/b6f00fa66ded19df9aff2d2b8c16a5c4fae07e26.png)
 > >
+
+(check-37)=
+## Before you move on
+
+How do you identify a triad’s root when another note is in the bass?
+
+Next · [Consonance and Dissonance](ch-38-consonance-and-dissonance.md)

@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10956/index.cnxml"
 ---
 
-[Practice](#review-08-practice)
+[Practice](#review-08-practice) · [Before you move on](#check-08)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -63,6 +63,7 @@ This time signature means that there are three quarter notes (or any combination
 > > - C is in a stately 4.
 > > - D is in 3, but the beat may be harder to feel than in A because the rhythms are more complex and the performer is taking some liberties with the [tempo](ch-13-tempo.md).
 
+(quick-review-3)=
 ## Reading Time Signatures
 
 Most time signatures contain two numbers. The top number tells you how many beats there are in a measure. The bottom number tells you what kind of note gets a beat.
@@ -126,3 +127,10 @@ A common exception to this rule of thumb is six eight time, and the other time s
 ![A six-eight rhythm with arrows showing two dotted-quarter beats, each divided into three eighth-note pulses.](../images/notation/compound-six-eight-beats.svg)
 
 In six eight time, a dotted quarter usually gets one beat. This is the easiest way to write beats that are evenly divided into three rather than two.
+
+(check-08)=
+## Before you move on
+
+Which part of a time signature tells you the written note value used for counting?
+
+Next · [Meter](ch-09-meter.md)

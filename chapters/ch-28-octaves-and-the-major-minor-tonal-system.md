@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10862/index.cnxml"
 ---
 
-[Practice](#review-28-practice)
+[Practice](#review-28-practice) · [Before you move on](#check-28)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -85,3 +85,10 @@ Now take a look at the piano keyboard. Only seven letter names are used to name 
 The white keys are the natural notes. Black keys can only be named using sharps or flats. The pattern repeats at the eighth tone of a scale, the octave.
 
 Whether it is a popular song, a classical symphony, or an old folk tune, most of the music that feels comfortable and familiar (to Western listeners) is based on either a major or minor scale. It is *tonal* music that mostly uses only seven of the notes within an octave: only one of the possible A\'s (A sharp, A natural, or A flat), one of the possible B\'s (B sharp, B natural, or B flat), and so on. The other notes in the chromatic scale are (usually) used sparingly to add interest or to (temporarily) change the key in the middle of the music. For more on the keys and scales that are the basis of tonal music, see [Major Keys and Scales](ch-30-major-keys-and-scales.md) and [Minor Keys and Scales](ch-31-minor-keys-and-scales.md).
+
+(check-28)=
+## Before you move on
+
+Which frequency ratio corresponds to an octave?
+
+Next · [Half Steps and Whole Steps](ch-29-half-steps-and-whole-steps.md)

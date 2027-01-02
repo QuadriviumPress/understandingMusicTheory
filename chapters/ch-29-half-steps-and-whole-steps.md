@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10866/index.cnxml"
 ---
 
-[Practice](#review-29-practice)
+[Practice](#review-29-practice) · [Before you move on](#check-29)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -95,3 +95,10 @@ You can count any number of whole steps or half steps between notes; just rememb
 > >
 > > If your answer is different, check to see if you have written a different <a href="ch-05-enharmonic-spelling.md">enharmonic spelling</a> of the note in the answer. For example, the B flat could be written as an A sharp.
 > >
+
+(check-29)=
+## Before you move on
+
+Where do two neighboring white keys form a half step?
+
+Next · [Major Keys and Scales](ch-30-major-keys-and-scales.md)

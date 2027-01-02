@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11654/index.cnxml"
 ---
 
+[Before you move on](#check-21)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -49,3 +51,10 @@ Harmony is the most emphasized and most highly developed element in [Western mus
 - *descant* - The melody is not always the highest line in the music. Attention is naturally drawn to high notes, so a part that is higher than the melody is sometimes given a special name such as \"descant\". This term is an old one going all the way back to when harmonies first began to be added to medieval chant. (See [Counterpoint](ch-22-counterpoint.md) for more about descants.)
 
 Suggestions for activities that introduce young students to harmony may be found in [Harmony with Drones](https://cnx.org/content/m11844), [Simple Chordal Harmony](https://cnx.org/content/m11875), [Parallel Harmonies](https://cnx.org/content/m11878), and [Independent Harmonies](https://cnx.org/content/m11874).
+
+(check-21)=
+## Before you move on
+
+What changes when you keep a melody fixed and vary its accompaniment?
+
+Next · [Counterpoint](ch-22-counterpoint.md)

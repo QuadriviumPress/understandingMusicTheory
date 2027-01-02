@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11644/index.cnxml"
 ---
 
+[Before you move on](#check-12)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -35,3 +37,10 @@ Another way to strongly establish the meter is to have the syncopated rhythm pla
 Syncopation can be added just by putting <a href="ch-15-dynamics-and-accents.md">accents</a> in unexpected places.
 
 Other musical traditions tend to be more rhythmically complex than Western music, and much of the syncopation in modern American music is due to the influence of [Non-Western](ch-24-classifying-music.md) traditions, particularly the African roots of the African-American tradition. Syncopation is such an important aspect of much American music, in fact, that the type of syncopation used in a piece is one of the most important clues to the style and genre of the music. [Ragtime](https://cnx.org/content/m10878), for example, would hardly be ragtime without the jaunty syncopations in the melody set against the steady unsyncopated bass. The \"swing\" rhythm in big-band jazz and the \"back-beat\" of many types of rock are also specific types of syncopation. If you want practice hearing syncopations, listen to some ragtime or jazz. Tap your foot to find the beat, and then notice how often important musical \"events\" are happening \"in between\" your foot-taps.
+
+(check-12)=
+## Before you move on
+
+How can a sustained sound make a weak beat feel accented?
+
+Next · [Tempo](ch-13-tempo.md)

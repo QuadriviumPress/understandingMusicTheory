@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10867/index.cnxml"
 ---
 
-[Practice](#review-32-practice) · [Summary](#review-32-summary)
+[Practice](#review-32-practice) · [Summary](#review-32-summary) · [Before you move on](#check-32)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -259,3 +259,10 @@ The examples given name the note reached if one starts on C, and goes up the nam
 - Inversions of perfect intervals are perfect.
 - Inversions of major intervals are minor, and inversions of minor intervals are major.
 - Inversions of augmented intervals are diminished, and inversions of diminished intervals are augmented.
+
+(check-32)=
+## Before you move on
+
+Why do you need the written note names as well as the distance in half steps to name an interval?
+
+Next · [Harmonic Series II: Harmonics, Intervals, and Instruments](ch-33-harmonic-series-ii-harmonics-intervals-and-instruments.md)

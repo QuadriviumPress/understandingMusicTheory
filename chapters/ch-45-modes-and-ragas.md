@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11633/index.cnxml"
 ---
 
-[Practice](#review-45-practice)
+[Practice](#review-45-practice) · [Before you move on](#check-45)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -139,3 +139,10 @@ In other music traditions, modes are much more like Indian ragas, featuring impo
 ## Bibliography
 
 Donald Jay Grout\'s A History of Western Music introduces both Greek and medieval modes. Lee Evans\'s Modes and Their Use in Jazz is both comprehensive and accessible for any musician who wants to begin to study that subject. For Western musicians, an introduction to ragas, that is neither too vague nor too technical, does not seem to be available as of this writing.
+
+(check-45)=
+## Before you move on
+
+Which features of a musical tradition might a list of scale notes leave out?
+
+Next · [Transposition: Changing Keys](ch-46-transposition-changing-keys.md)

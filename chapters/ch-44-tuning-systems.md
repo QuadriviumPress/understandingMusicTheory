@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11639/index.cnxml"
 ---
 
-[Further study](#review-44-further)
+[Further study](#review-44-further) · [Before you move on](#check-44)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -169,3 +169,10 @@ Some music traditions even use an extremely precise version of wide tuning. The 
 - The Huygens-Fokker Foundation has a very large on-line [bibliography](http://www.huygens-fokker.org/docs/bibliography.html) of tuning and temperament.
 - Alfredo Capurso, a researcher in Italy, has developed the Circular Harmonic System (c.ha.s), a tempered tuning system that solves the wolf fifth problem by adjusting the size of the octave as well as the fifth. It also provides an algorithm for generating microtonal scales. You can read about it at the [Circular Harmonic System website](http://www.chas.it/) or download a [paper](http://math.unipa.it/~grim/Quaderno19_Capurso_09_engl.pdf) on the subject. You can also listen to piano performances using this tuning by searching for \"CHAS tuning\" at YouTube.
 - A number of YouTube videos provide comparisons that you can listen to, for example comparisons of just intonation and equal temperament, or comparisons of various temperaments.
+
+(check-44)=
+## Before you move on
+
+Why can two tuning systems give different frequencies to the same named note?
+
+Next · [Modes and Ragas](ch-45-modes-and-ragas.md)

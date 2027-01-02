@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10842/index.cnxml"
 ---
 
-[Practice](#review-42-practice)
+[Practice](#review-42-practice) · [Before you move on](#check-42)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -104,3 +104,10 @@ Being able to spot that overall architecture as we listen - knowing, so to speak
 - **Ternary Form** - Three main sections, usually A B A or A B A\'.
 - **Cyclic Form** - There are two very different uses of this term. One refers to long multimovement works (a \"song cycle\", for example) that have an overarching theme and structure binding them together. It may also refer to a single movement or piece of music with a form based on the constant repetition of a single short section. This may be an exact repetition (*ostinato*) in one part of the music (for example, the bass line, or the rhythm section), while development, variation, or new melodies occur in other parts. Or it may be a repetition that gradually changes and evolves. This intense-repetition type of cyclic form is very common in folk musics around the world and often finds its way into classical and popular musics, too.
 - **Sonata form** - may also be called sonata-allegro or first-movement form. It is in fact often found in the first movement of a sonata, but it has been an extremely popular form with many well-known composers, and so can be found anywhere from the first movement of a quartet to the final movement of a symphony. In this relatively complex form (too complex to outline here), repetition and development of melodic themes within a framework of expected key changes allow the composer to create a long movement that is unified enough that it makes sense to the listener, but varied enough that it does not get boring.
+
+(check-42)=
+## Before you move on
+
+Which returns and contrasts would you mark on a first listening?
+
+Next · [Ear Training](ch-43-ear-training.md)

@@ -16,6 +16,10 @@ notation can begin with [Sound and Acoustics](chapters/ch-25-acoustics-for-music
 or [Notes, Keys, and Scales](chapters/ch-28-octaves-and-the-major-minor-tonal-system.md).
 :::
 
+## Who this book is for
+
+If you are learning to read music, start with the staff and follow the diagrams as you listen or play. If you already read notation, use the lessons on intervals, scales, and chords to explain relationships you hear.
+
 ## Start reading
 
 Read the [course introduction](front/introduction.md) or choose a starting point below.
@@ -39,7 +43,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Four. Each adjacent pair of lines encloses one space. Count from the bottom line upward.
 
-[Review the staff](chapters/ch-01-the-staff.md)
+[Review lines and spaces on the staff](chapters/ch-01-the-staff.md#quick-review-1)
 ```
 
 ```{admonition} Can two written pitches have different names but share a piano key?
@@ -47,7 +51,7 @@ Four. Each adjacent pair of lines encloses one space. Count from the bottom line
 
 Yes. F sharp and G flat use the same key on a standard piano. Their spellings indicate different relationships to the surrounding notes.
 
-[Review enharmonic spelling](chapters/ch-05-enharmonic-spelling.md)
+[Review enharmonic notes](chapters/ch-05-enharmonic-spelling.md#quick-review-2)
 ```
 
 ```{admonition} How many quarter notes fill one complete measure in three-four time?
@@ -55,7 +59,7 @@ Yes. F sharp and G flat use the same key on a standard piano. Their spellings in
 
 Three. The lower number specifies the quarter note as the unit, and the upper number gives the number of units per measure.
 
-[Review time signatures](chapters/ch-08-time-signature.md)
+[Review reading time signatures](chapters/ch-08-time-signature.md#quick-review-3)
 ```
 
 ## What you will find

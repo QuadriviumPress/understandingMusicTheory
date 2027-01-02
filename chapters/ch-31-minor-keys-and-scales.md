@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m10856/index.cnxml"
 ---
 
-[Practice](#review-31-practice)
+[Practice](#review-31-practice) · [Before you move on](#check-31)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -125,3 +125,10 @@ You may find it helpful to notice that the \"relative major\" of the Dorian begi
 ![A natural, harmonic, melodic, and Dorian minor scales compared in ascending and descending form.](../images/notation/a-minor-types-with-dorian-comparison.svg)
 
 You may also find it useful to compare the dorian with the minor scales from [link]. Notice in particular the relationship of the altered notes in the harmonic, melodic, and dorian minors.
+
+(check-31)=
+## Before you move on
+
+Which scale degrees distinguish natural minor from harmonic minor?
+
+Next · [Interval](ch-32-interval.md)

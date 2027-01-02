@@ -8,6 +8,8 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12401/index.cnxml"
 ---
 
+[What is Ear Training?](#topic-43-1) · [Ear Training Skills](#topic-43-2) · [Before you move on](#check-43)
+
 ```{tip} As you read
 :class: qp-chapter
 
@@ -16,6 +18,7 @@ Choose a familiar interval and sing it from several starting pitches. Check each
 
 *Ear training develops the basic listening skills of the music student. Here are some suggestions for developing the various ear training skills, including a downloadable game to play.*
 
+(topic-43-1)=
 ## What is Ear Training?
 
 When musicians talk about *ear*, they don\'t mean the sense organ itself so much as the brain\'s ability to perceive, distinguish, and understand what the ear has heard. The term *ear training* refers to teaching musicians to recognize information about [notes](ch-06-duration-note-lengths-in-written-music.md) and [chords](ch-21-harmony.md) just by hearing them.
@@ -34,6 +37,7 @@ So, you often don\'t need to know exactly what notes or chords are being played.
 
 As with all other musical skills, there are many different levels and kinds of proficiency. One musician may be very good at \"playing by ear\", but may not even read music and cannot name [intervals](ch-32-interval.md) or write the music down. Another may be very good at \"taking dictation\" (writing down the music they hear), and yet feel unable to do jazz improvisation. As always, the key is to practice the particular skills that you want to develop.
 
+(topic-43-2)=
 ## Ear Training Skills
 
 ### Tuning
@@ -83,3 +87,10 @@ This is the skill that allowed Beethoven to continue composing masterpieces even
 - Once again, practice is the best way to become good at this. Start with tunes that you know well, but don\'t know what the (written) notes are. Listen to them in your head (or play a recording) while trying to write them down. Then play what you have written, noticing where you were correct and where you made mistakes. Which intervals are you good at hearing? Which do you have trouble identifying? Do you often mistake one particular interval for another? Do you tend to identify a note by its interval from the previous note or by its place in the chord or in the key? Answering these questions will help you improve more quickly.
 - Some people find it easier to learn to recognize intervals if they associate each interval with a familiar tune. (For example, in the familiar song from The Sound of Music that begins \"Do, a deer, a female deer\...\", all the intervals in the phrase \"a female deer\" are major thirds, and every interval in the phrase \"someday I\'ll wish upon a star\" in the song \"Somewhere Over the Rainbow\" is a minor third.) The tune should be very familiar, so when trying to hear a [tritone](ch-32-interval.md), some people will prefer thinking of the beginning of \"The Simpsons\" theme; others will prefer the beginning of \"Maria\" from West Side Story. If you think this method will work for you, try playing the interval you are having trouble hearing, and see what tune it reminds you of. As of this writing, [TrainEar](http://www.trainear.com/Interval_Song_Associations_Interval_Songs_Song_Hints_23_2009.php) included a long list, with links to recordings, or songs that can be associated with various intervals.
 - Try searching at YouTube for \"Interval song\" or \"ear training\" to find videos that you might find helpful.
+
+(check-43)=
+## Before you move on
+
+Choose an interval you often confuse with another. How could you practice telling them apart?
+
+Next · [Tuning Systems](ch-44-tuning-systems.md)
