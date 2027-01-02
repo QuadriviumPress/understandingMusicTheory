@@ -34,6 +34,8 @@ In a Practice block, answer the question before scrolling down to the solution.
 | name chords and analyze progressions | [Triads](chapters/ch-36-triads.md) |
 | develop your ear and practical fluency | [Ear Training](chapters/ch-43-ear-training.md) |
 
+**Worked examples** · [Hearing groups of beats](chapters/ch-09-meter.md#worked-09) · [Counting a dotted duration](chapters/ch-11-dots-ties-and-borrowed-divisions.md#worked-11) · [Locating an overtone](chapters/ch-27-harmonic-series-i-timbre-and-octaves.md#worked-27)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

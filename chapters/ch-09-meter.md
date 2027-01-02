@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m12405/index.cnxml"
 ---
 
-[What is Meter?](#topic-09-1) · [Classifying Meters](#topic-09-2) · [Recognizing Meters](#topic-09-3) · [Before you move on](#check-09)
+[What is Meter?](#topic-09-1) · [Classifying Meters](#topic-09-2) · [Recognizing Meters](#topic-09-3) · [Hearing groups of beats](#worked-09) · [Before you move on](#check-09)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -50,6 +50,27 @@ This may take some practice if you\'re not used to it, but it can be useful prac
 ![Chart of simple and compound duple, triple, and quadruple meters with count syllables and example time signatures.](../images/notation/common-meter-counting-chart.svg)
 
 Remember that meter is not the same as time signature; the time signatures given here are just examples. For example, 2/2 and 2/8 are also simple duple meters.
+
+(worked-09)=
+## Hearing groups of beats
+
+**Quick reference** — Duple and triple describe the number of main beats. Simple and compound describe how each beat divides.
+
+```{admonition} Worked example
+**Problem** — A measure has three main beats, each divided into three equal parts. What kind of meter is it?
+
+**Strategy** — Name the beat count and the subdivision separately.
+
+**Solution** — Three beats give triple meter. Three parts per beat make it compound triple.
+
+**Check** — With eighth notes as subdivisions, the nine parts fill a 9/8 measure.
+```
+
+```{warning} Common mistake
+Three subdivisions do not by themselves imply triple meter. Two beats can also divide into three parts each.
+```
+
+**Explore further** — See [meter and time signatures](https://quadriviumpress.com/musicTheory/ch-004-meter/) in *Open Music Theory*.
 
 (check-09)=
 ## Before you move on

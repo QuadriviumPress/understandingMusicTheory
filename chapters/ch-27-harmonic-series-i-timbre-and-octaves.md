@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m13682/index.cnxml"
 ---
 
-[Practice](#review-27-practice) · [Before you move on](#check-27)
+[Practice](#review-27-practice) · [Locating an overtone](#worked-27) · [Before you move on](#check-27)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -94,6 +94,27 @@ For example, a note that is twice the frequency of another note is one [octave](
 > > 4.  The eighth, sixteenth, and thirty-second harmonics will also be A\'s.
 
 A mathematical way to say this is \"if two notes are an octave apart, the [ratio](https://cnx.org/content/m11808) of their frequencies is two to one (2:1)\". Although the notes themselves can be any frequency, the 2:1 ratio is the same for all octaves. Other frequency ratios between two notes also lead to particular pitch relationships between the notes, so we will return to the harmonic series later, after learning to name those pitch relationships, or [intervals](ch-32-interval.md).
+
+(worked-27)=
+## Locating an overtone
+
+**Quick reference** — In a complete harmonic series, the fundamental is harmonic one and the first overtone is harmonic two.
+
+```{admonition} Worked example
+**Problem** — For a 110 Hz fundamental, what is the frequency of the third overtone in this series?
+
+**Strategy** — Translate the overtone number into a harmonic number.
+
+**Solution** — The third overtone is harmonic four, at $4\times110=440$ Hz.
+
+**Check** — Two successive octave doublings take 110 Hz to 220 Hz and then to 440 Hz.
+```
+
+```{warning} Common mistake
+Some instruments have missing or inharmonic partials. Check the spectrum before assuming the complete harmonic pattern.
+```
+
+**Explore further** — See [harmonics and timbre](https://quadriviumpress.com/physicsOfMusic/ch-05-fourier-analysis-harmonics-and-timbre/) in *Physics of Music*.
 
 (check-27)=
 ## Before you move on

@@ -8,7 +8,7 @@ open_access: true
 source: "https://github.com/cnx-user-books/cnxbook-understanding-basic-music-theory/blob/d748840fe868c82b529005c2b16748fe1471108c/modules/m11888/index.cnxml"
 ---
 
-[Practice](#review-11-practice) · [Before you move on](#check-11)
+[Practice](#review-11-practice) · [Counting a dotted duration](#worked-11) · [Before you move on](#check-11)
 
 ```{tip} As you read
 :class: qp-chapter
@@ -82,6 +82,27 @@ Notes in jazzy-sounding music that has a \"swing\" beat are often assumed to be 
 ![Swing notation showing pairs of written eighth notes or dotted-eighth–sixteenth rhythms interpreted as triplet quarter–eighth patterns.](../images/notation/swing-rhythm-interpretation.svg)
 
 Jazz or blues with a <em>"swing" rhythm</em> often assumes that all divisions are triplets. The swung triplets may be written as triplets, or they may simply be written as "straight" eighth notes or dotted eighth-sixteenths. If rhythms are not written as triplets, the tempo marking usually includes an indication to "swing", or it may simply be implied by the style and genre of the music.
+
+(worked-11)=
+## Counting a dotted duration
+
+**Quick reference** — A single dot adds half the original written duration. A tie joins durations at the same pitch.
+
+```{admonition} Worked example
+**Problem** — How many eighth notes equal a dotted half note?
+
+**Strategy** — Express the undotted value in eighth notes first.
+
+**Solution** — A half note lasts four eighth notes. The dot adds two more for a total of six.
+
+**Check** — A half note tied to a quarter note lasts the same amount of time.
+```
+
+```{warning} Common mistake
+A dot adds half the value it follows. Its length changes with the note.
+```
+
+**Explore further** — See [dots, rests, and ties](https://quadriviumpress.com/musicTheory/ch-006-rhythmic-values/) in *Open Music Theory*.
 
 (check-11)=
 ## Before you move on
